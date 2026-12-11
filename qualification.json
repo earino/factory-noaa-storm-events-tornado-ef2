@@ -1,0 +1,667 @@
+{
+ "ok": true,
+ "dataset": "/output/extract",
+ "gate_version": "1.6.1",
+ "artifact": {
+  "train": {
+   "file": "public/train.csv",
+   "sha256": "afbe99fb34c16996a16856cdc69a7cd17b41de65133763bfb94bdec9229b20a8",
+   "bytes": 1573230
+  },
+  "eval": {
+   "file": "public/eval.csv",
+   "sha256": "3932c6cd07c0e82ba25e65664a22503ecbbec961790d602d2a475aad945ccf92",
+   "bytes": 388202
+  },
+  "holdout": {
+   "file": "private/holdout.csv",
+   "sha256": "2c7cfc13b54bac73bdfa981834fe991787405b203b5b67a255409cf8fbdfec8a",
+   "bytes": 555476
+  },
+  "meta.json": {
+   "file": "meta.json",
+   "sha256": "1e9b4f0866b4f48109b5047339a3f21b2a33e866126af14afb52df5c7f7e8b6b",
+   "bytes": 1255
+  },
+  "quality.json": {
+   "file": "quality.json",
+   "sha256": "b99a73f667f27b2a3a536e99639808d3068564cbdcd92b7918e81d959d88cce1",
+   "bytes": 15599
+  },
+  "scanned_files": {
+   "meta.json": "1e9b4f0866b4f48109b5047339a3f21b2a33e866126af14afb52df5c7f7e8b6b",
+   "private/holdout.csv": "2c7cfc13b54bac73bdfa981834fe991787405b203b5b67a255409cf8fbdfec8a",
+   "public/eval.csv": "3932c6cd07c0e82ba25e65664a22503ecbbec961790d602d2a475aad945ccf92",
+   "public/train.csv": "afbe99fb34c16996a16856cdc69a7cd17b41de65133763bfb94bdec9229b20a8",
+   "quality.json": "b99a73f667f27b2a3a536e99639808d3068564cbdcd92b7918e81d959d88cce1"
+  },
+  "artifact_version": {
+   "digest": "f3829a9bc32f47f205540b15ff914aaf86b74582df9ade380fc4bde38e5276ca",
+   "components": [
+    "eval",
+    "holdout",
+    "meta.json",
+    "quality.json",
+    "train"
+   ]
+  }
+ },
+ "results": [
+  {
+   "check": "descriptor",
+   "ok": true,
+   "detail": "quality.json loaded for 'noaa-storm-events-tornado-ef2'",
+   "evidence": {}
+  },
+  {
+   "check": "battery.exact_recovery",
+   "ok": true,
+   "detail": "Any zero-error exact reconstruction of a scored row blocks qualification",
+   "evidence": {
+    "version": "1.0.0",
+    "ok": true,
+    "input_digest": "1a18a139423019be9e169579057382da0f753fcaf4fa58abc9be982bd7a0e79d",
+    "code": {
+     "artifact_scrub.py": "8c663253e691a7b8751f9c853b40a3752a833360caafb1ea8e8f534e64af4b68",
+     "leakage_battery.py": "adbf7ee0aca0012b78cc1f1e4aeb968a23717cae30f66a02e080215e75f830e3",
+     "recovery_recipes.py": "f64c542fcda232169c95ace17421b45275194b934938c0ea4c9b68e6f844ad0e"
+    },
+    "freeze_sha256": "e6b345b6acc6dd219bedd0b7060a10ace0f53716861abf23992ead7c7a02bf28",
+    "all_results_sha256": "94ae51ccd2790d5ddcc34089ac4af7f0acab24e8224dd8c4a5e247cb37c1d16b",
+    "detail_files": {
+     "results-0000.jsonl": {
+      "sha256": "e6d6f79860377d37e6fbcb84a94fc1f2443905f3338d6851e106af1a8082f0f8",
+      "bytes": 172653
+     }
+    },
+    "exact": [],
+    "failures": [],
+    "flags": [],
+    "flag_count": 0,
+    "attempted": {
+     "statistical": 636,
+     "supervised": 220
+    },
+    "constant_or_uncovered": {
+     "statistical": 78,
+     "supervised": 86
+    },
+    "scope": {
+     "donors": [
+      "self",
+      "all"
+     ],
+     "exploratory_keys": 8,
+     "exploratory_operands": 8,
+     "max_columns": 128,
+     "scored_labels_read": false,
+     "tokens_per_column": 80,
+     "train_labels": "supervised controls only"
+    }
+   }
+  },
+  {
+   "check": "battery.recorded_in_quality",
+   "ok": true,
+   "detail": "Construction must record the computed battery receipt in quality.json; use --record-battery",
+   "evidence": {}
+  },
+  {
+   "check": "artifacts.no_shipped_answers",
+   "ok": true,
+   "detail": "Every generated artifact file is scanned for shipped answer scaffolds",
+   "evidence": {
+    "version": "1.0.1",
+    "ok": true,
+    "files": {
+     "meta.json": "1e9b4f0866b4f48109b5047339a3f21b2a33e866126af14afb52df5c7f7e8b6b",
+     "private/holdout.csv": "2c7cfc13b54bac73bdfa981834fe991787405b203b5b67a255409cf8fbdfec8a",
+     "public/eval.csv": "3932c6cd07c0e82ba25e65664a22503ecbbec961790d602d2a475aad945ccf92",
+     "public/train.csv": "afbe99fb34c16996a16856cdc69a7cd17b41de65133763bfb94bdec9229b20a8",
+     "quality.json": "b99a73f667f27b2a3a536e99639808d3068564cbdcd92b7918e81d959d88cce1"
+    },
+    "tree_digest": "48cf81cb3033b868256ad63382dfba4bb9785bcc46a7bd0efe2ef7484aafeb17",
+    "findings": [],
+    "finding_count": 0,
+    "truncated": false,
+    "scope": {
+     "identifier_count": 9678,
+     "scored_windows": [
+      [
+       "2019-01-08",
+       "2022-01-01"
+      ],
+      [
+       "2022-01-08",
+       "2026-01-01"
+      ]
+     ],
+     "split_files_excluded": 3,
+     "executes_code": false
+    }
+   }
+  },
+  {
+   "check": "contract.declared",
+   "ok": true,
+   "detail": "evaluation_contract required: intended use, access, vintage and evidence",
+   "evidence": {}
+  },
+  {
+   "check": "contract.scope",
+   "ok": true,
+   "detail": "use='retrospective_research'; access='isolated_rows'; eval is development, holdout is final",
+   "evidence": {}
+  },
+  {
+   "check": "contract.vintage_and_selection",
+   "ok": true,
+   "detail": "Vintage, selection and limitations must be explicit; declarations are not measurements",
+   "evidence": {}
+  },
+  {
+   "check": "contract.label_availability",
+   "ok": true,
+   "detail": "No full-row availability ledger: training-label timing UNVERIFIED; retrospective use only",
+   "evidence": {}
+  },
+  {
+   "check": "contract.every_input_has_availability_evidence",
+   "ok": true,
+   "detail": "Every solver-visible non-target column needs availability evidence; missing: []",
+   "evidence": {}
+  },
+  {
+   "check": "contract.cross_row_review",
+   "ok": true,
+   "detail": "Document applicable cross-row probes and every solver-visible auxiliary file",
+   "evidence": {}
+  },
+  {
+   "check": "leakage.declared_columns",
+   "ok": true,
+   "detail": "every shipped column is declared",
+   "evidence": {
+    "undeclared": []
+   }
+  },
+  {
+   "check": "leakage.answer_source_absent",
+   "ok": true,
+   "detail": "no answer source or post-hoc column is shipped",
+   "evidence": {
+    "shipped_forbidden": []
+   }
+  },
+  {
+   "check": "leakage.every_column_could_be_scored",
+   "ok": true,
+   "detail": "every column was scored for leakage",
+   "evidence": {
+    "unscorable": []
+   }
+  },
+  {
+   "check": "leakage.no_single_column_determines_the_target",
+   "ok": true,
+   "detail": "no shipped column separates the classes on its own",
+   "evidence": {
+    "offenders": [],
+    "high_cardinality": [
+     "BEGIN_DATE_TIME@eval",
+     "BEGIN_DATE_TIME@holdout",
+     "BEGIN_DATE_TIME@train",
+     "CZ_NAME@eval",
+     "event_id@eval",
+     "event_id@holdout",
+     "event_id@train"
+    ],
+    "missing_splits": []
+   }
+  },
+  {
+   "check": "leakage.high_cardinality_declared",
+   "ok": true,
+   "detail": "high-cardinality columns are declared as identifiers or free fields",
+   "evidence": {
+    "undeclared": [],
+    "declared": [
+     "BEGIN_DATE_TIME",
+     "CZ_NAME",
+     "event_id"
+    ]
+   }
+  },
+  {
+   "check": "timing.prediction_time_declared",
+   "ok": true,
+   "detail": "prediction instant is declared",
+   "evidence": {}
+  },
+  {
+   "check": "timing.no_post_hoc_feature",
+   "ok": true,
+   "detail": "no feature is documented as post-hoc",
+   "evidence": {
+    "overlap": []
+   }
+  },
+  {
+   "check": "timing.label_source_is_not_a_feature",
+   "ok": true,
+   "detail": "the label source is not a feature",
+   "evidence": {
+    "source_features": []
+   }
+  },
+  {
+   "check": "timing.every_feature_documented",
+   "ok": true,
+   "detail": "features documented as available 'prediction_time'",
+   "evidence": {
+    "features_documented_at": "prediction_time"
+   }
+  },
+  {
+   "check": "timing.instant_declared",
+   "ok": true,
+   "detail": "prediction instant kind='event_time' citation=True",
+   "evidence": {
+    "prediction_instant": {
+     "citation": "BEGIN_DATE_TIME is the published event-start time; no separate first-report timestamp is published, so this is an unverified event-time decision proxy.",
+     "days_after_period_end": null,
+     "kind": "event_time",
+     "period": null
+    }
+   }
+  },
+  {
+   "check": "timing.publication_lag_measured",
+   "ok": true,
+   "detail": "0 of 0 observed period_end -> published dates are usable",
+   "evidence": {
+    "observations": [],
+    "measured_lag_days": null,
+    "source_kind": "administrative_record"
+   }
+  },
+  {
+   "check": "timing.event_feature_availability_unverified",
+   "ok": true,
+   "detail": "Administrative current-vintage retrospective research: event-time availability UNVERIFIED; no period lag invented",
+   "evidence": {
+    "features_lag_days": null,
+    "instant_lag_days": null,
+    "measured_lag_days": null
+   }
+  },
+  {
+   "check": "timing.instant_accounts_for_publication_lag",
+   "ok": true,
+   "detail": "instant kind is 'event_time' while features publish Noned after the period",
+   "evidence": {
+    "kind": "event_time",
+    "features_lag_days": null
+   }
+  },
+  {
+   "check": "timing.event_selection_declared",
+   "ok": true,
+   "detail": "Event selection rule declared for retrospective review; prediction-time eligibility is not established",
+   "evidence": {
+    "latest_period_used": "",
+    "fields": [
+     "EVENT_TYPE",
+     "TOR_F_SCALE",
+     "BEGIN_DATE_TIME",
+     "STATE",
+     "BEGIN_LAT",
+     "BEGIN_LON"
+    ],
+    "rule": "Keep EVENT_TYPE exactly Tornado; keep only TOR_F_SCALE in EF0-EF5, valid BEGIN_DATE_TIME, a U.S. state or territory value in STATE, and nonmissing latitude and longitude. Exclude blank or unknown TOR_F_SCALE rather than assigning a negative label. Split by BEGIN_DATE_TIME with 7-day embargoes at the start of eval and holdout."
+   }
+  },
+  {
+   "check": "units.measured_columns_declare_unit_and_frame",
+   "ok": true,
+   "detail": "2 measured column(s) declare unit and frame",
+   "evidence": {
+    "measurements": [
+     {
+      "column": "BEGIN_LAT",
+      "frame": "WGS84 decimal degrees latitude at event start",
+      "unit": "degrees"
+     },
+     {
+      "column": "BEGIN_LON",
+      "frame": "WGS84 decimal degrees longitude at event start",
+      "unit": "degrees"
+     }
+    ]
+   }
+  },
+  {
+   "check": "units.validation_receipt",
+   "ok": true,
+   "detail": "No external threshold, so no unit-validation receipt is required",
+   "evidence": {}
+  },
+  {
+   "check": "splits.time_column_declared",
+   "ok": true,
+   "detail": "split overlap is checked against 'BEGIN_DATE_TIME'",
+   "evidence": {}
+  },
+  {
+   "check": "splits.machine_readable_windows",
+   "ok": true,
+   "detail": "train/eval/holdout windows are declared with start/end",
+   "evidence": {
+    "split_windows": {
+     "train": {
+      "start": "2007-01-01T00:00:00.000",
+      "end": "2019-01-01T00:00:00.000"
+     },
+     "eval": {
+      "start": "2019-01-08T00:00:00.000",
+      "end": "2022-01-01T00:00:00.000"
+     },
+     "holdout": {
+      "start": "2022-01-08T00:00:00.000",
+      "end": "2026-01-01T00:00:00.000"
+     }
+    }
+   }
+  },
+  {
+   "check": "splits.files_present",
+   "ok": true,
+   "detail": "all three split files exist",
+   "evidence": {
+    "missing": []
+   }
+  },
+  {
+   "check": "splits.non_empty",
+   "ok": true,
+   "detail": "every split has rows",
+   "evidence": {
+    "train": {
+     "rows": 16367,
+     "positives": 2165,
+     "negatives": 14202,
+     "positive_rate": 0.132278
+    },
+    "eval": {
+     "rows": 3987,
+     "positives": 497,
+     "negatives": 3490,
+     "positive_rate": 0.124655
+    },
+    "holdout": {
+     "rows": 5691,
+     "positives": 858,
+     "negatives": 4833,
+     "positive_rate": 0.150764
+    }
+   }
+  },
+  {
+   "check": "splits.eval_and_holdout_have_both_classes",
+   "ok": true,
+   "detail": "eval and holdout each contain positives and negatives",
+   "evidence": {
+    "train": {
+     "rows": 16367,
+     "positives": 2165,
+     "negatives": 14202,
+     "positive_rate": 0.132278
+    },
+    "eval": {
+     "rows": 3987,
+     "positives": 497,
+     "negatives": 3490,
+     "positive_rate": 0.124655
+    },
+    "holdout": {
+     "rows": 5691,
+     "positives": 858,
+     "negatives": 4833,
+     "positive_rate": 0.150764
+    }
+   }
+  },
+  {
+   "check": "splits.positive_events_declared",
+   "ok": true,
+   "detail": "eval and holdout declare positives and distinct events",
+   "evidence": {
+    "declared": {
+     "train": {
+      "positives": 2165,
+      "distinct_events": 528
+     },
+     "eval": {
+      "positives": 497,
+      "distinct_events": 117
+     },
+     "holdout": {
+      "positives": 858,
+      "distinct_events": 196
+     }
+    }
+   }
+  },
+  {
+   "check": "splits.positive_events_match_rows",
+   "ok": true,
+   "detail": "declared positive counts match the rows",
+   "evidence": {
+    "mismatched": []
+   }
+  },
+  {
+   "check": "splits.event_key_column_declared",
+   "ok": true,
+   "detail": "clustered events are counted by 'BEGIN_DATE_TIME' (date part)",
+   "evidence": {}
+  },
+  {
+   "check": "splits.distinct_events_match_rows",
+   "ok": true,
+   "detail": "declared clustered event counts match the rows",
+   "evidence": {
+    "recomputed": {
+     "train": 528,
+     "eval": 117,
+     "holdout": 196
+    },
+    "declared": {
+     "train": {
+      "positives": 2165,
+      "distinct_events": 528
+     },
+     "eval": {
+      "positives": 497,
+      "distinct_events": 117
+     },
+     "holdout": {
+      "positives": 858,
+      "distinct_events": 196
+     }
+    }
+   }
+  },
+  {
+   "check": "splits.enough_clustered_positives",
+   "ok": true,
+   "detail": "eval and holdout carry enough independent positive events to score",
+   "evidence": {
+    "thin": [],
+    "recomputed_events": {
+     "train": 528,
+     "eval": 117,
+     "holdout": 196
+    },
+    "minimums": {
+     "positives": 30,
+     "distinct_events": 20
+    }
+   }
+  },
+  {
+   "check": "splits.rates_not_uniform",
+   "ok": true,
+   "detail": "positive rates are between 0 and 1",
+   "evidence": {
+    "rates": [
+     0.132278,
+     0.124655,
+     0.150764
+    ]
+   }
+  },
+  {
+   "check": "splits.actual_ranges_computed",
+   "ok": true,
+   "detail": "row timestamps found for every split",
+   "evidence": {
+    "ranges": {
+     "train": {
+      "min": "2007-02-02T03:10:00",
+      "max": "2018-12-31T15:38:00"
+     },
+     "eval": {
+      "min": "2019-01-08T10:20:00",
+      "max": "2021-12-31T17:39:00"
+     },
+     "holdout": {
+      "min": "2022-01-08T15:55:00",
+      "max": "2025-12-28T21:22:00"
+     }
+    }
+   }
+  },
+  {
+   "check": "splits.actual_ranges_disjoint",
+   "ok": true,
+   "detail": "the rows of the three splits occupy disjoint periods",
+   "evidence": {
+    "ranges": {
+     "train": {
+      "min": "2007-02-02T03:10:00",
+      "max": "2018-12-31T15:38:00"
+     },
+     "eval": {
+      "min": "2019-01-08T10:20:00",
+      "max": "2021-12-31T17:39:00"
+     },
+     "holdout": {
+      "min": "2022-01-08T15:55:00",
+      "max": "2025-12-28T21:22:00"
+     }
+    },
+    "overlaps": []
+   }
+  },
+  {
+   "check": "splits.rows_within_declared_windows",
+   "ok": true,
+   "detail": "every row falls inside its split's declared window",
+   "evidence": {
+    "windows": {
+     "train": {
+      "start": "2007-01-01T00:00:00.000",
+      "end": "2019-01-01T00:00:00.000"
+     },
+     "eval": {
+      "start": "2019-01-08T00:00:00.000",
+      "end": "2022-01-01T00:00:00.000"
+     },
+     "holdout": {
+      "start": "2022-01-08T00:00:00.000",
+      "end": "2026-01-01T00:00:00.000"
+     }
+    },
+    "ranges": {
+     "train": {
+      "min": "2007-02-02T03:10:00",
+      "max": "2018-12-31T15:38:00"
+     },
+     "eval": {
+      "min": "2019-01-08T10:20:00",
+      "max": "2021-12-31T17:39:00"
+     },
+     "holdout": {
+      "min": "2022-01-08T15:55:00",
+      "max": "2025-12-28T21:22:00"
+     }
+    }
+   }
+  },
+  {
+   "check": "splits.no_cross_split_entities",
+   "ok": true,
+   "detail": "no event_id appears in more than one split",
+   "evidence": {
+    "shared_sample": [],
+    "shared_count": 0
+   }
+  },
+  {
+   "check": "splits.duplicate_entities_within_splits",
+   "ok": true,
+   "detail": "0 repeated-identifier rows within splits, at most the declared 0",
+   "evidence": {
+    "duplicate_rows": {},
+    "declared": 0
+   }
+  },
+  {
+   "check": "runner.layout",
+   "ok": true,
+   "detail": "holdout is private and train/eval are public",
+   "evidence": {}
+  },
+  {
+   "check": "runner.meta_json_keys",
+   "ok": true,
+   "detail": "meta.json carries the keys the runner reads",
+   "evidence": {
+    "keys": [
+     "columns",
+     "description",
+     "id_columns",
+     "name",
+     "positive_label",
+     "positive_rate",
+     "rows",
+     "split",
+     "split_description",
+     "target"
+    ]
+   }
+  },
+  {
+   "check": "runner.meta_matches_files",
+   "ok": true,
+   "detail": "meta.json agrees with the split files",
+   "evidence": {
+    "problems": []
+   }
+  },
+  {
+   "check": "runner.meta_counts_match_files",
+   "ok": true,
+   "detail": "meta rows and rates match the files",
+   "evidence": {}
+  },
+  {
+   "check": "runner.id_columns_are_not_features",
+   "ok": true,
+   "detail": "declared identifiers are not also listed as features",
+   "evidence": {}
+  }
+ ],
+ "failed_checks": []
+}

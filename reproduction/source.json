@@ -1,0 +1,136 @@
+{
+  "construction": {
+    "access_recipe": "Download the latest StormEvents_details-ftp_v1.0_dYYYY_cYYYYMMDD.csv.gz for each year 2007-2025 from https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/ ; read with pandas.read_csv(..., compression='gzip', low_memory=False); keep EVENT_TYPE == 'Tornado' and TOR_F_SCALE in EF0-EF5; no other table is needed for the core label.",
+    "expected_size": "Details files for 2007-2025 total roughly 200-250 MB gzipped; the tornado subset is about 25,000-30,000 event rows, with roughly 10-15% EF2+.",
+    "format": "Gzip-compressed CSV, one Event Details file per data year.",
+    "source_examples": "EVENT_TYPE = 'Tornado'; TOR_F_SCALE in {EF0, EF1, EF2, EF3, EF4, EF5}; SOURCE examples include 'Trained Spotter', 'Public', and 'Law Enforcement'; BEGIN_DATE_TIME format 'DD-MMM-YY HH:MM:SS'; CZ_TYPE in {C, Z, M}."
+  },
+  "dataset_id": "noaa-storm-events-tornado-ef2",
+  "evidence": [
+    {
+      "claim": "The Storm Events bulk download is split into details, locations, and fatalities CSVs linked by event ID.",
+      "quote": "Storm Data is divided between three separate CSVs (details, locations, and fatalities) linked by the event ID number.",
+      "url": "https://www.ncei.noaa.gov/access/storm-events-database/bulk-data"
+    },
+    {
+      "claim": "TOR_F_SCALE is the highest EF rating assigned to a tornado event; EF2+ denotes significant damage.",
+      "quote": "The Enhanced Fujita (EF) Scale classifies tornado intensity based on observed damage.",
+      "url": "https://www.ncei.noaa.gov/sites/default/files/2026-10/Storm%20Events%20Database%20Bulk%20Direct%20Download%20Documentation.pdf"
+    },
+    {
+      "claim": "Storm Data is an official NOAA publication compiled from NWS reports.",
+      "quote": "Storm Data is an official publication of the National Oceanic and Atmospheric Administration (NOAA)",
+      "url": "https://www.ncei.noaa.gov/access/storm-events-database/faq"
+    },
+    {
+      "claim": "NCEI says its government web pages are in the U.S. public domain unless specifically annotated otherwise.",
+      "quote": "The information on government web pages is in the public domain and not subject to copyright protection within the United States unless specifically annotated otherwise (copyright may be held elsewhere).",
+      "url": "https://data.ngdc.noaa.gov/ngdcinfo/privacy.html"
+    },
+    {
+      "claim": "NOAA's library states that U.S. federal government works are generally not protected by copyright and are in the public domain under 17 U.S.C. 105.",
+      "quote": "Works of the U.S. federal government are generally not protected by copyright in the United States and are automatically in the public domain (17 USC\u00a7 105).",
+      "url": "https://library.noaa.gov/blogs/news-research-highlights/question-of-the-quarter-noaacopyright"
+    },
+    {
+      "claim": "NCEI's metadata requires citation of the dataset when used as a source.",
+      "quote": "Cite dataset when used as a source.",
+      "url": "https://www.ncei.noaa.gov/access/metadata/landing-page/bin/iso?id=gov.noaa.ncdc:C00510"
+    }
+  ],
+  "limitations": [
+    "The database does not record the first-report timestamp; BEGIN_DATE_TIME is used as a proxy, and some reports may have arrived after the event began.",
+    "SOURCE is the reporting source recorded in Storm Data and may have been updated after the event; it is not guaranteed to be known at the exact start.",
+    "Tornadoes in the same outbreak are correlated; the 7-day embargo reduces but does not eliminate cross-split dependence.",
+    "EF ratings depend on damage surveys and on population/damage indicators; rural tornadoes may be underrated.",
+    "Storm Data includes only events meeting reporting criteria, so the population is a selected sample of all tornadoes.",
+    "Some Storm Data narratives incorporate third-party reports; this task uses only structured event fields and excludes narratives.",
+    "The database is updated; pin a fixed cYYYYMMDD creation stamp for reproducibility.",
+    "Pre-2007 F-scale events are excluded to avoid mixing scales.",
+    "This is a current-vintage retrospective compilation, not a historical operational feed; it does not prove what was operationally available at the time."
+  ],
+  "reason": "NOAA NCEI Storm Events provides direct gzip CSV downloads, documented event-level fields, a clear post-survey binary label, and a U.S. federal public-domain basis; the tornado EF2+ task has enough independent events for fixed chronological splits.",
+  "source": {
+    "attribution": "NOAA National Centers for Environmental Information, Storm Events Database",
+    "citation": "NOAA National Centers for Environmental Information. Storm Events Database. https://www.ncei.noaa.gov/stormevents/.",
+    "documentation_url": "https://www.ncei.noaa.gov/sites/default/files/2026-10/Storm%20Events%20Database%20Bulk%20Direct%20Download%20Documentation.pdf",
+    "license": "U.S. Government work - public domain in the United States (17 U.S.C. 105); foreign copyrights may apply; NCEI requests citation",
+    "publisher": "NOAA National Centers for Environmental Information (NCEI)",
+    "redistribution": true,
+    "terms_excerpt": "The information on government web pages is in the public domain and not subject to copyright protection within the United States unless specifically annotated otherwise (copyright may be held elsewhere).",
+    "terms_url": "https://data.ngdc.noaa.gov/ngdcinfo/privacy.html",
+    "urls": [
+      "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/",
+      "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2025_c20261119.csv.gz"
+    ]
+  },
+  "task": {
+    "decision_user": "NWS Warning Coordination Meteorologist or local emergency manager deciding the scale of immediate life-safety and damage response.",
+    "features": [
+      {
+        "availability": "Present in the current-vintage archive as a full state or territory name; historical availability at event time is unverified.",
+        "evidence_url": "https://www.ncei.noaa.gov/sites/default/files/2026-10/Storm%20Events%20Database%20Bulk%20Direct%20Download%20Documentation.pdf",
+        "meaning": "State, territory, or marine-zone name where the event began; current-vintage Storm Events details carry full uppercase state and territory names in STATE.",
+        "name": "STATE"
+      },
+      {
+        "availability": "Present in the current-vintage archive; historical availability at event time is unverified.",
+        "evidence_url": "https://www.ncei.noaa.gov/sites/default/files/2026-10/Storm%20Events%20Database%20Bulk%20Direct%20Download%20Documentation.pdf",
+        "meaning": "County or parish, NWS public forecast-zone, or marine-zone name.",
+        "name": "CZ_NAME"
+      },
+      {
+        "availability": "Present in the current-vintage archive; C, Z, or M location type; historical availability at event time is unverified.",
+        "evidence_url": "https://www.ncei.noaa.gov/sites/default/files/2026-10/Storm%20Events%20Database%20Bulk%20Direct%20Download%20Documentation.pdf",
+        "meaning": "Whether the location is a county C, NWS public forecast zone Z, or marine zone M.",
+        "name": "CZ_TYPE"
+      },
+      {
+        "availability": "Present in the current-vintage archive; historical availability at event time is unverified.",
+        "evidence_url": "https://www.ncei.noaa.gov/sites/default/files/2026-10/Storm%20Events%20Database%20Bulk%20Direct%20Download%20Documentation.pdf",
+        "meaning": "NWS Weather Forecast Office county warning area in which the event occurred.",
+        "name": "WFO"
+      },
+      {
+        "availability": "Present in the current-vintage archive; event-start local time used as a first-report proxy; no separate first-report timestamp exists.",
+        "evidence_url": "https://www.ncei.noaa.gov/sites/default/files/2026-10/Storm%20Events%20Database%20Bulk%20Direct%20Download%20Documentation.pdf",
+        "meaning": "Event start date and time in local time, formatted from the publisher timestamp; used as the first-report decision proxy because no separate first-report timestamp is published.",
+        "name": "BEGIN_DATE_TIME"
+      },
+      {
+        "availability": "Present in the current-vintage archive; historical availability at event time is unverified.",
+        "evidence_url": "https://www.ncei.noaa.gov/sites/default/files/2026-10/Storm%20Events%20Database%20Bulk%20Direct%20Download%20Documentation.pdf",
+        "meaning": "Month in which the event occurred.",
+        "name": "MONTH_NAME"
+      },
+      {
+        "availability": "Present in the current-vintage archive as decimal degrees; historical availability at event time is unverified.",
+        "evidence_url": "https://www.ncei.noaa.gov/sites/default/files/2026-10/Storm%20Events%20Database%20Bulk%20Direct%20Download%20Documentation.pdf",
+        "meaning": "Event start latitude in decimal degrees.",
+        "name": "BEGIN_LAT"
+      },
+      {
+        "availability": "Present in the current-vintage archive as decimal degrees; historical availability at event time is unverified.",
+        "evidence_url": "https://www.ncei.noaa.gov/sites/default/files/2026-10/Storm%20Events%20Database%20Bulk%20Direct%20Download%20Documentation.pdf",
+        "meaning": "Event start longitude in decimal degrees.",
+        "name": "BEGIN_LON"
+      },
+      {
+        "availability": "Recorded reporting source may have been updated after the event; availability at decision time is unverified.",
+        "evidence_url": "https://www.ncei.noaa.gov/sites/default/files/2026-10/Storm%20Events%20Database%20Bulk%20Direct%20Download%20Documentation.pdf",
+        "meaning": "Reporting source recorded in Storm Data, for example trained spotter, public, or law enforcement.",
+        "name": "SOURCE"
+      }
+    ],
+    "outcome_horizon": "The NWS post-event damage survey, typically completed within days; the database records the highest EF rating along the event path.",
+    "population": "Storm Events Database tornado events with EVENT_TYPE exactly 'Tornado' and BEGIN_DATE_TIME from 2007-01-01 through 2025-12-31, a TOR_F_SCALE in EF0-EF5, a U.S. state or territory value in STATE, and nonmissing BEGIN_LAT, BEGIN_LON and BEGIN_DATE_TIME. Events with blank or unrecognized TOR_F_SCALE are excluded rather than assigned a negative label; missing location or time is excluded. The current-vintage STATE field carries full state and territory names such as TEXAS and PUERTO RICO.",
+    "prediction_time": "BEGIN_DATE_TIME in local time, used as the first-report decision proxy because the publisher does not record a separate first-report timestamp; only fields reported at or before that instant are intended inputs.",
+    "question": "At the moment a U.S. tornado is first reported, will the post-event damage survey assign it an EF2 or stronger rating?",
+    "simple_references": "National EF2+ base rate; state-by-month base rate; majority class EF0/EF1. Persistence is not applicable because tornado events are not repeated entities.",
+    "split_policy": "Fixed chronological boundaries by BEGIN_DATE_TIME: train 2007-01-01 to 2018-12-31; eval 2019-01-01 to 2021-12-31; holdout 2022-01-01 to 2025-12-31. Drop the first 7 days of eval and holdout as an embargo to reduce same-outbreak leakage.",
+    "target": "1 if TOR_F_SCALE is EF2, EF3, EF4, or EF5; 0 if EF0 or EF1; rows with blank or unknown TOR_F_SCALE are excluded.",
+    "usefulness": "At first report the EF rating is unknown and assigned only after a damage survey. A model must combine location, season, time of day, and reporting source to estimate the probability of significant damage. It is not a copied field because the label is post-survey and the features are pre-survey; SOURCE may have been updated after the event, a stated limitation."
+  },
+  "title": "Will a reported U.S. tornado be rated EF2 or stronger? Forward intensity prediction from Storm Events at first report",
+  "verdict": "ready"
+}

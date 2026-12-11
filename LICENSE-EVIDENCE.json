@@ -1,0 +1,11 @@
+{
+  "ok": true,
+  "terms_url": "https://data.ngdc.noaa.gov/ngdcinfo/privacy.html",
+  "terms_sha256": "472f577c9f53d5f54782f71a9e6a110b694b9e8b4fd33fcb26a4bc4e6417e999",
+  "documentation_url": "https://www.ncei.noaa.gov/sites/default/files/2026-10/Storm%20Events%20Database%20Bulk%20Direct%20Download%20Documentation.pdf",
+  "documentation_sha256": "2ab0acb9d46410d2f1344ee3084613528a9b2e34e911d1d448256977adae2e29",
+  "quoted_excerpt": "The information on government web pages is in the public domain and not subject to copyright protection within the United States unless specifically annotated otherwise (copyright may be held elsewhere).",
+  "excerpt_found": true,
+  "excerpt_match": "contiguous",
+  "scope": "Captured publisher bytes and quote presence; semantic applicability reviewed separately"
+}

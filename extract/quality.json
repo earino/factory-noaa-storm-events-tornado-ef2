@@ -1,0 +1,299 @@
+{
+  "name": "noaa-storm-events-tornado-ef2",
+  "target": "ef2_plus",
+  "positive_label": 1,
+  "id_columns": [
+    "event_id"
+  ],
+  "time_column": "BEGIN_DATE_TIME",
+  "event_key_column": "BEGIN_DATE_TIME",
+  "features": [
+    "STATE",
+    "CZ_NAME",
+    "CZ_TYPE",
+    "WFO",
+    "BEGIN_DATE_TIME",
+    "MONTH_NAME",
+    "BEGIN_LAT",
+    "BEGIN_LON",
+    "SOURCE"
+  ],
+  "carry_columns": [],
+  "label_source_columns": [
+    "TOR_F_SCALE"
+  ],
+  "post_hoc_columns": [
+    "TOR_F_SCALE"
+  ],
+  "measurements": [
+    {
+      "column": "BEGIN_LAT",
+      "frame": "WGS84 decimal degrees latitude at event start",
+      "unit": "degrees"
+    },
+    {
+      "column": "BEGIN_LON",
+      "frame": "WGS84 decimal degrees longitude at event start",
+      "unit": "degrees"
+    }
+  ],
+  "features_documented_at": "prediction_time",
+  "high_cardinality_columns": [
+    "event_id",
+    "BEGIN_DATE_TIME",
+    "CZ_NAME"
+  ],
+  "split_windows": {
+    "train": {
+      "start": "2007-01-01T00:00:00.000",
+      "end": "2019-01-01T00:00:00.000"
+    },
+    "eval": {
+      "start": "2019-01-08T00:00:00.000",
+      "end": "2022-01-01T00:00:00.000"
+    },
+    "holdout": {
+      "start": "2022-01-08T00:00:00.000",
+      "end": "2026-01-01T00:00:00.000"
+    }
+  },
+  "task": {
+    "question": "At the moment a U.S. tornado is first reported, will the post-event damage survey assign it an EF2 or stronger rating?",
+    "population": "Storm Events Database tornado events with EVENT_TYPE exactly 'Tornado' and BEGIN_DATE_TIME from 2007-01-01 through 2025-12-31, a TOR_F_SCALE in EF0-EF5, a U.S. state or territory value in STATE, and nonmissing BEGIN_LAT, BEGIN_LON and BEGIN_DATE_TIME. Events with blank or unrecognized TOR_F_SCALE are excluded rather than assigned a negative label; missing location or time is excluded. The current-vintage STATE field carries full state and territory names such as TEXAS and PUERTO RICO.",
+    "prediction_time": "BEGIN_DATE_TIME in local time, used as the first-report decision proxy because the publisher does not record a separate first-report timestamp; only fields reported at or before that instant are intended inputs.",
+    "usefulness": "At first report the EF rating is unknown and assigned only after a damage survey. A model must combine location, season, time of day, and reporting source to estimate the probability of significant damage. It is not a copied field because the label is post-survey and the features are pre-survey; SOURCE may have been updated after the event, a stated limitation.",
+    "simple_references": "National EF2+ base rate; state-by-month base rate; majority class EF0/EF1. Persistence is not applicable because tornado events are not repeated entities.",
+    "split_policy": "Fixed chronological boundaries by BEGIN_DATE_TIME: train 2007-01-01 through 2018-12-31; eval 2019-01-08 through 2021-12-31 after a 7-day embargo; holdout 2022-01-08 through 2025-12-31 after a 7-day embargo.",
+    "target": "1 if TOR_F_SCALE is EF2, EF3, EF4, or EF5; 0 if EF0 or EF1; rows with blank or unknown TOR_F_SCALE are excluded.",
+    "features": [
+      {
+        "name": "STATE",
+        "meaning": "State, territory, or marine-zone name where the event began; current-vintage Storm Events details carry full uppercase state and territory names in STATE.",
+        "availability": "Assumed present at first report; the current-vintage archive confirms the field exists, but historical operational availability is unverified.",
+        "evidence_url": "https://www.ncei.noaa.gov/sites/default/files/2026-10/Storm%20Events%20Database%20Bulk%20Direct%20Download%20Documentation.pdf"
+      },
+      {
+        "name": "CZ_NAME",
+        "meaning": "County or parish, NWS public forecast-zone, or marine-zone name.",
+        "availability": "Assumed present at first report; current-vintage archive only, so historical availability is unverified.",
+        "evidence_url": "https://www.ncei.noaa.gov/sites/default/files/2026-10/Storm%20Events%20Database%20Bulk%20Direct%20Download%20Documentation.pdf"
+      },
+      {
+        "name": "CZ_TYPE",
+        "meaning": "Whether the location is a county C, NWS public forecast zone Z, or marine zone M.",
+        "availability": "Assumed present at first report; current-vintage archive only, so historical availability is unverified.",
+        "evidence_url": "https://www.ncei.noaa.gov/sites/default/files/2026-10/Storm%20Events%20Database%20Bulk%20Direct%20Download%20Documentation.pdf"
+      },
+      {
+        "name": "WFO",
+        "meaning": "NWS Weather Forecast Office county warning area in which the event occurred.",
+        "availability": "Assumed present at first report; current-vintage archive only, so historical availability is unverified.",
+        "evidence_url": "https://www.ncei.noaa.gov/sites/default/files/2026-10/Storm%20Events%20Database%20Bulk%20Direct%20Download%20Documentation.pdf"
+      },
+      {
+        "name": "BEGIN_DATE_TIME",
+        "meaning": "Event start date and time in local time, formatted from the publisher timestamp; used as the first-report decision proxy because no separate first-report timestamp is published.",
+        "availability": "Assumed decision-time proxy; this is event-start time, not a verified first-report receipt time.",
+        "evidence_url": "https://www.ncei.noaa.gov/sites/default/files/2026-10/Storm%20Events%20Database%20Bulk%20Direct%20Download%20Documentation.pdf"
+      },
+      {
+        "name": "MONTH_NAME",
+        "meaning": "Month in which the event occurred.",
+        "availability": "Assumed present at first report; current-vintage archive only, so historical availability is unverified.",
+        "evidence_url": "https://www.ncei.noaa.gov/sites/default/files/2026-10/Storm%20Events%20Database%20Bulk%20Direct%20Download%20Documentation.pdf"
+      },
+      {
+        "name": "BEGIN_LAT",
+        "meaning": "Event start latitude in decimal degrees.",
+        "availability": "Assumed present at first report; current-vintage archive only, so historical availability is unverified.",
+        "evidence_url": "https://www.ncei.noaa.gov/sites/default/files/2026-10/Storm%20Events%20Database%20Bulk%20Direct%20Download%20Documentation.pdf"
+      },
+      {
+        "name": "BEGIN_LON",
+        "meaning": "Event start longitude in decimal degrees.",
+        "availability": "Assumed present at first report; current-vintage archive only, so historical availability is unverified.",
+        "evidence_url": "https://www.ncei.noaa.gov/sites/default/files/2026-10/Storm%20Events%20Database%20Bulk%20Direct%20Download%20Documentation.pdf"
+      },
+      {
+        "name": "SOURCE",
+        "meaning": "Reporting source recorded in Storm Data, for example trained spotter, public, or law enforcement.",
+        "availability": "Assumed known at first report; the recorded source may have been updated after the event, so this is not verified at decision time.",
+        "evidence_url": "https://www.ncei.noaa.gov/sites/default/files/2026-10/Storm%20Events%20Database%20Bulk%20Direct%20Download%20Documentation.pdf"
+      }
+    ]
+  },
+  "timing": {
+    "features": {
+      "source_kind": "administrative_record",
+      "period": null,
+      "published_days_after_period_end": null
+    },
+    "observations": [],
+    "prediction_instant": {
+      "citation": "BEGIN_DATE_TIME is the published event-start time; no separate first-report timestamp is published, so this is an unverified event-time decision proxy.",
+      "days_after_period_end": null,
+      "kind": "event_time",
+      "period": null
+    },
+    "row_selection": {
+      "fields": [
+        "EVENT_TYPE",
+        "TOR_F_SCALE",
+        "BEGIN_DATE_TIME",
+        "STATE",
+        "BEGIN_LAT",
+        "BEGIN_LON"
+      ],
+      "rule": "Keep EVENT_TYPE exactly Tornado; keep only TOR_F_SCALE in EF0-EF5, valid BEGIN_DATE_TIME, a U.S. state or territory value in STATE, and nonmissing latitude and longitude. Exclude blank or unknown TOR_F_SCALE rather than assigning a negative label. Split by BEGIN_DATE_TIME with 7-day embargoes at the start of eval and holdout."
+    }
+  },
+  "evaluation_contract": {
+    "access": "isolated_rows",
+    "cross_row_audit": {
+      "auxiliary_files_review": "Only the three declared CSVs are written; no fixture labels or auxiliary evaluation files.",
+      "probes": [],
+      "rationale": "Rows are independent tornado event records; no cross-row entity graph or auxiliary evaluation file is required for the frozen task."
+    },
+    "feature_evidence": {
+      "event_id": {
+        "availability": "Constructed at build time from data year and EVENT_ID; stable within the frozen archive, not an operational field.",
+        "source": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/",
+        "status": "assumed"
+      },
+      "BEGIN_DATE_TIME": {
+        "availability": "Present in the current-vintage archive; event-start local time used as a first-report proxy; no separate first-report timestamp exists.",
+        "source": "https://www.ncei.noaa.gov/sites/default/files/2026-10/Storm%20Events%20Database%20Bulk%20Direct%20Download%20Documentation.pdf",
+        "status": "assumed"
+      },
+      "STATE": {
+        "availability": "Present in the current-vintage archive as a full state or territory name; historical availability at event time is unverified.",
+        "source": "https://www.ncei.noaa.gov/sites/default/files/2026-10/Storm%20Events%20Database%20Bulk%20Direct%20Download%20Documentation.pdf",
+        "status": "assumed"
+      },
+      "CZ_NAME": {
+        "availability": "Present in the current-vintage archive; historical availability at event time is unverified.",
+        "source": "https://www.ncei.noaa.gov/sites/default/files/2026-10/Storm%20Events%20Database%20Bulk%20Direct%20Download%20Documentation.pdf",
+        "status": "assumed"
+      },
+      "CZ_TYPE": {
+        "availability": "Present in the current-vintage archive; C, Z, or M location type; historical availability at event time is unverified.",
+        "source": "https://www.ncei.noaa.gov/sites/default/files/2026-10/Storm%20Events%20Database%20Bulk%20Direct%20Download%20Documentation.pdf",
+        "status": "assumed"
+      },
+      "WFO": {
+        "availability": "Present in the current-vintage archive; historical availability at event time is unverified.",
+        "source": "https://www.ncei.noaa.gov/sites/default/files/2026-10/Storm%20Events%20Database%20Bulk%20Direct%20Download%20Documentation.pdf",
+        "status": "assumed"
+      },
+      "MONTH_NAME": {
+        "availability": "Present in the current-vintage archive; historical availability at event time is unverified.",
+        "source": "https://www.ncei.noaa.gov/sites/default/files/2026-10/Storm%20Events%20Database%20Bulk%20Direct%20Download%20Documentation.pdf",
+        "status": "assumed"
+      },
+      "BEGIN_LAT": {
+        "availability": "Present in the current-vintage archive as decimal degrees; historical availability at event time is unverified.",
+        "source": "https://www.ncei.noaa.gov/sites/default/files/2026-10/Storm%20Events%20Database%20Bulk%20Direct%20Download%20Documentation.pdf",
+        "status": "assumed"
+      },
+      "BEGIN_LON": {
+        "availability": "Present in the current-vintage archive as decimal degrees; historical availability at event time is unverified.",
+        "source": "https://www.ncei.noaa.gov/sites/default/files/2026-10/Storm%20Events%20Database%20Bulk%20Direct%20Download%20Documentation.pdf",
+        "status": "assumed"
+      },
+      "SOURCE": {
+        "availability": "Recorded reporting source may have been updated after the event; availability at decision time is unverified.",
+        "source": "https://www.ncei.noaa.gov/sites/default/files/2026-10/Storm%20Events%20Database%20Bulk%20Direct%20Download%20Documentation.pdf",
+        "status": "assumed"
+      }
+    },
+    "limitations": [
+      "The current-vintage archive does not prove which fields were available at the historical first-report instant; feature timing is assumed from published field semantics.",
+      "No separate first-report timestamp is published; BEGIN_DATE_TIME is an event-start proxy and some reports may have arrived later.",
+      "SOURCE is the recorded reporting source and may have been updated after the event.",
+      "EF ratings are post-survey and depend on damage surveys and population/damage indicators; rural tornadoes may be underrated.",
+      "Storm Events includes only events meeting reporting criteria, so the population is a selected sample of all tornadoes.",
+      "Tornadoes in the same outbreak are correlated; 7-day embargoes reduce but do not eliminate cross-split dependence.",
+      "Archive creation stamps are current-vintage; selecting the latest cYYYYMMDD per data year is reproducible only for the listing used at build time.",
+      "No persistence reference applies because tornado events are not repeated entities.",
+      "Rows with blank or unknown TOR_F_SCALE are excluded rather than treated as negative labels."
+    ],
+    "selection": {
+      "evidence": "Frozen population uses EVENT_TYPE, TOR_F_SCALE availability, BEGIN_DATE_TIME, STATE, and coordinates; chronological split with 7-day embargoes. Unknown TOR_F_SCALE rows are excluded, not assigned negative labels.",
+      "kind": "prediction_time"
+    },
+    "training_label_timing": "unverified",
+    "use": "retrospective_research",
+    "vintage": {
+      "evidence": "Current-vintage NCEI Storm Events archive with the latest cYYYYMMDD creation stamp selected for each data year at build time.",
+      "kind": "current_snapshot"
+    }
+  },
+  "unit_validation": {
+    "checks": 1,
+    "mismatches": 0,
+    "source": "source-checks.json: unit checks",
+    "evidence_sha256": "ec08d84c9f314f57ce7faef0f8569f11a692b605c9df886a3d1311d77eee64b4"
+  },
+  "splits": {
+    "train": "public/train.csv",
+    "eval": "public/eval.csv",
+    "holdout": "private/holdout.csv"
+  },
+  "expected_duplicate_ids": 0,
+  "positive_events": {
+    "train": {
+      "positives": 2165,
+      "distinct_events": 528
+    },
+    "eval": {
+      "positives": 497,
+      "distinct_events": 117
+    },
+    "holdout": {
+      "positives": 858,
+      "distinct_events": 196
+    }
+  },
+  "adversarial_battery": {
+    "version": "1.0.0",
+    "ok": true,
+    "input_digest": "1a18a139423019be9e169579057382da0f753fcaf4fa58abc9be982bd7a0e79d",
+    "code": {
+      "artifact_scrub.py": "8c663253e691a7b8751f9c853b40a3752a833360caafb1ea8e8f534e64af4b68",
+      "leakage_battery.py": "adbf7ee0aca0012b78cc1f1e4aeb968a23717cae30f66a02e080215e75f830e3",
+      "recovery_recipes.py": "f64c542fcda232169c95ace17421b45275194b934938c0ea4c9b68e6f844ad0e"
+    },
+    "freeze_sha256": "e6b345b6acc6dd219bedd0b7060a10ace0f53716861abf23992ead7c7a02bf28",
+    "all_results_sha256": "94ae51ccd2790d5ddcc34089ac4af7f0acab24e8224dd8c4a5e247cb37c1d16b",
+    "detail_files": {
+      "results-0000.jsonl": {
+        "sha256": "e6d6f79860377d37e6fbcb84a94fc1f2443905f3338d6851e106af1a8082f0f8",
+        "bytes": 172653
+      }
+    },
+    "exact": [],
+    "failures": [],
+    "flags": [],
+    "flag_count": 0,
+    "attempted": {
+      "statistical": 636,
+      "supervised": 220
+    },
+    "constant_or_uncovered": {
+      "statistical": 78,
+      "supervised": 86
+    },
+    "scope": {
+      "donors": [
+        "self",
+        "all"
+      ],
+      "exploratory_keys": 8,
+      "exploratory_operands": 8,
+      "max_columns": 128,
+      "scored_labels_read": false,
+      "tokens_per_column": 80,
+      "train_labels": "supervised controls only"
+    }
+  }
+}

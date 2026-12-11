@@ -1,0 +1,365 @@
+{
+  "schema": "factory-1",
+  "dataset": "noaa-storm-events-tornado-ef2",
+  "version": "v-ad2053fc8667430c",
+  "artifact_version": "f3829a9bc32f47f205540b15ff914aaf86b74582df9ade380fc4bde38e5276ca",
+  "assets": {
+    "LICENSE-EVIDENCE.json": {
+      "sha256": "372a2d33e89576f1cba34bdcad08b4933d0ce3cfa2b412163065efffa62368b9",
+      "bytes": 804,
+      "asset_name": "LICENSE-EVIDENCE.json"
+    },
+    "LICENSE.md": {
+      "sha256": "c7659cebaea7abfff72c8aa99c662f22263276b3c3c02a07d6015a0b31d987fd",
+      "bytes": 1163,
+      "asset_name": "LICENSE.md"
+    },
+    "README.md": {
+      "sha256": "fce2e02ee3775a25f6293e5c30d21c544e43f9f0753b6e671ec90feeaad648e1",
+      "bytes": 4564,
+      "asset_name": "README.md"
+    },
+    "SOURCES.json": {
+      "sha256": "10ab8f254e9c91649526fe4bc4998f20bfed171d577e037bf2055698ff478414",
+      "bytes": 7944,
+      "asset_name": "SOURCES.json"
+    },
+    "evaluation.json": {
+      "sha256": "8d3a5deb8055188dfb5976cd530e9adf3f6957eec4fdd1440b2df6060718e9bf",
+      "bytes": 2290,
+      "asset_name": "evaluation.json"
+    },
+    "extract/meta.json": {
+      "sha256": "1e9b4f0866b4f48109b5047339a3f21b2a33e866126af14afb52df5c7f7e8b6b",
+      "bytes": 1255,
+      "asset_name": "extract__meta.json"
+    },
+    "extract/private/holdout.csv": {
+      "sha256": "2c7cfc13b54bac73bdfa981834fe991787405b203b5b67a255409cf8fbdfec8a",
+      "bytes": 555476,
+      "asset_name": "extract__private__holdout.csv"
+    },
+    "extract/public/eval.csv": {
+      "sha256": "3932c6cd07c0e82ba25e65664a22503ecbbec961790d602d2a475aad945ccf92",
+      "bytes": 388202,
+      "asset_name": "extract__public__eval.csv"
+    },
+    "extract/public/train.csv": {
+      "sha256": "afbe99fb34c16996a16856cdc69a7cd17b41de65133763bfb94bdec9229b20a8",
+      "bytes": 1573230,
+      "asset_name": "extract__public__train.csv"
+    },
+    "extract/quality.json": {
+      "sha256": "b99a73f667f27b2a3a536e99639808d3068564cbdcd92b7918e81d959d88cce1",
+      "bytes": 15599,
+      "asset_name": "extract__quality.json"
+    },
+    "get_dataset.py": {
+      "sha256": "fad89222d50f9d9709225c34909be74c591df409c08b8b5951eba9d3cadfdd48",
+      "bytes": 3680,
+      "asset_name": "get_dataset.py"
+    },
+    "qualification.json": {
+      "sha256": "9c3d0014e013339f02692078e7287c3f1d13cc8ffefab33659d750521126d061",
+      "bytes": 16826,
+      "asset_name": "qualification.json"
+    },
+    "reproduction/LICENSE-CC0-1.0.txt": {
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "bytes": 7048,
+      "asset_name": "reproduction__LICENSE-CC0-1.0.txt"
+    },
+    "reproduction/LICENSE-MIT.txt": {
+      "sha256": "56b932ff064e5da113ae10175c8546325f64f26e1ece71683ffcbf8b2304fe1c",
+      "bytes": 1124,
+      "asset_name": "reproduction__LICENSE-MIT.txt"
+    },
+    "reproduction/artifact_scrub.py": {
+      "sha256": "8c663253e691a7b8751f9c853b40a3752a833360caafb1ea8e8f534e64af4b68",
+      "bytes": 11369,
+      "asset_name": "reproduction__artifact_scrub.py"
+    },
+    "reproduction/build.py": {
+      "sha256": "4d961c40f23d9f8db44dd6da07cd52c76727ca8d4a12fe0d4a64ca298e41869a",
+      "bytes": 15925,
+      "asset_name": "reproduction__build.py"
+    },
+    "reproduction/construction.json": {
+      "sha256": "02dc335506a189b098eaff87ba6dc352c613f7f5360bf7eac8dbf56fa8d56ee0",
+      "bytes": 16258,
+      "asset_name": "reproduction__construction.json"
+    },
+    "reproduction/dataset_package.py": {
+      "sha256": "c2364defe58dcc99322be59a1bb04894ce00e823ce37afeb37bc31012f744327",
+      "bytes": 7927,
+      "asset_name": "reproduction__dataset_package.py"
+    },
+    "reproduction/dataset_run.py": {
+      "sha256": "8085fae14d6e93b852e692e18c1ef72113a3601f48f78901b6d1ae6db278de57",
+      "bytes": 12381,
+      "asset_name": "reproduction__dataset_run.py"
+    },
+    "reproduction/get_dataset.py": {
+      "sha256": "fad89222d50f9d9709225c34909be74c591df409c08b8b5951eba9d3cadfdd48",
+      "bytes": 3680,
+      "asset_name": "reproduction__get_dataset.py"
+    },
+    "reproduction/leakage_battery.py": {
+      "sha256": "adbf7ee0aca0012b78cc1f1e4aeb968a23717cae30f66a02e080215e75f830e3",
+      "bytes": 17379,
+      "asset_name": "reproduction__leakage_battery.py"
+    },
+    "reproduction/provenance.json": {
+      "sha256": "7ae4c5059a35f90efa35f61d3df6a31622a301ef6aeafea34668f971996af4c4",
+      "bytes": 573,
+      "asset_name": "reproduction__provenance.json"
+    },
+    "reproduction/qualify_dataset.py": {
+      "sha256": "bff6d43d0904182e2612c32bab702e41addbf389904a236c209e78be39e37a6b",
+      "bytes": 66067,
+      "asset_name": "reproduction__qualify_dataset.py"
+    },
+    "reproduction/recovery_recipes.py": {
+      "sha256": "f64c542fcda232169c95ace17421b45275194b934938c0ea4c9b68e6f844ad0e",
+      "bytes": 17609,
+      "asset_name": "reproduction__recovery_recipes.py"
+    },
+    "reproduction/requirements.txt": {
+      "sha256": "5c72f3268174d20364624f76680e189c408a05dba2e7b8cfe12d077b3865e7f0",
+      "bytes": 160,
+      "asset_name": "reproduction__requirements.txt"
+    },
+    "reproduction/source.json": {
+      "sha256": "590ca8dc36ce1479dbdfa9a209dc51815f2f167a5f469d3443a229d257dd428f",
+      "bytes": 12039,
+      "asset_name": "reproduction__source.json"
+    },
+    "reproduction/source_io.py": {
+      "sha256": "0c60eed4968cd342148efbaac7e4fa98f00708d8e6c14c0929928687b9af1ea3",
+      "bytes": 5607,
+      "asset_name": "reproduction__source_io.py"
+    },
+    "reproduction/train.py": {
+      "sha256": "a3c6bcf13735bc85c52129ded68f839090dffdc266ebc3810dc61b2e6ea5e7e8",
+      "bytes": 2500,
+      "asset_name": "reproduction__train.py"
+    },
+    "reproduction/validate.py": {
+      "sha256": "b597e7f84fed614e64b4a86fbecbd6ec0145916a24d0d221a796586976418e7b",
+      "bytes": 1277,
+      "asset_name": "reproduction__validate.py"
+    },
+    "reproduction/validate.sh": {
+      "sha256": "3f06ca48f11c2e05d331b4d8394284925de660c1d4b086d2f8243959e83b7e6d",
+      "bytes": 482,
+      "asset_name": "reproduction__validate.sh"
+    },
+    "source-checks.json": {
+      "sha256": "ec08d84c9f314f57ce7faef0f8569f11a692b605c9df886a3d1311d77eee64b4",
+      "bytes": 7859,
+      "asset_name": "source-checks.json"
+    },
+    "source-snapshot.tar.gz": {
+      "sha256": "f58e8c9e428ddf50c3364600699cf93e448c46047897ad2f6b7469f6b60f3973",
+      "bytes": 257539149,
+      "asset_name": "source-snapshot.tar.gz"
+    },
+    "verify_dataset.py": {
+      "sha256": "f4a4bb7f565cdbd075c520621f881876b491eaed91a5e6e70afb31e4753f9834",
+      "bytes": 1276,
+      "asset_name": "verify_dataset.py"
+    }
+  },
+  "source": {
+    "attribution": "NOAA National Centers for Environmental Information, Storm Events Database",
+    "citation": "NOAA National Centers for Environmental Information. Storm Events Database. https://www.ncei.noaa.gov/stormevents/.",
+    "documentation_url": "https://www.ncei.noaa.gov/sites/default/files/2026-10/Storm%20Events%20Database%20Bulk%20Direct%20Download%20Documentation.pdf",
+    "license": "U.S. Government work - public domain in the United States (17 U.S.C. 105); foreign copyrights may apply; NCEI requests citation",
+    "publisher": "NOAA National Centers for Environmental Information (NCEI)",
+    "redistribution": true,
+    "terms_excerpt": "The information on government web pages is in the public domain and not subject to copyright protection within the United States unless specifically annotated otherwise (copyright may be held elsewhere).",
+    "terms_url": "https://data.ngdc.noaa.gov/ngdcinfo/privacy.html",
+    "urls": [
+      "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/",
+      "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2025_c20261119.csv.gz"
+    ]
+  },
+  "task": {
+    "decision_user": "NWS Warning Coordination Meteorologist or local emergency manager deciding the scale of immediate life-safety and damage response.",
+    "features": [
+      {
+        "availability": "Present in the current-vintage archive as a full state or territory name; historical availability at event time is unverified.",
+        "evidence_url": "https://www.ncei.noaa.gov/sites/default/files/2026-10/Storm%20Events%20Database%20Bulk%20Direct%20Download%20Documentation.pdf",
+        "meaning": "State, territory, or marine-zone name where the event began; current-vintage Storm Events details carry full uppercase state and territory names in STATE.",
+        "name": "STATE"
+      },
+      {
+        "availability": "Present in the current-vintage archive; historical availability at event time is unverified.",
+        "evidence_url": "https://www.ncei.noaa.gov/sites/default/files/2026-10/Storm%20Events%20Database%20Bulk%20Direct%20Download%20Documentation.pdf",
+        "meaning": "County or parish, NWS public forecast-zone, or marine-zone name.",
+        "name": "CZ_NAME"
+      },
+      {
+        "availability": "Present in the current-vintage archive; C, Z, or M location type; historical availability at event time is unverified.",
+        "evidence_url": "https://www.ncei.noaa.gov/sites/default/files/2026-10/Storm%20Events%20Database%20Bulk%20Direct%20Download%20Documentation.pdf",
+        "meaning": "Whether the location is a county C, NWS public forecast zone Z, or marine zone M.",
+        "name": "CZ_TYPE"
+      },
+      {
+        "availability": "Present in the current-vintage archive; historical availability at event time is unverified.",
+        "evidence_url": "https://www.ncei.noaa.gov/sites/default/files/2026-10/Storm%20Events%20Database%20Bulk%20Direct%20Download%20Documentation.pdf",
+        "meaning": "NWS Weather Forecast Office county warning area in which the event occurred.",
+        "name": "WFO"
+      },
+      {
+        "availability": "Present in the current-vintage archive; event-start local time used as a first-report proxy; no separate first-report timestamp exists.",
+        "evidence_url": "https://www.ncei.noaa.gov/sites/default/files/2026-10/Storm%20Events%20Database%20Bulk%20Direct%20Download%20Documentation.pdf",
+        "meaning": "Event start date and time in local time, formatted from the publisher timestamp; used as the first-report decision proxy because no separate first-report timestamp is published.",
+        "name": "BEGIN_DATE_TIME"
+      },
+      {
+        "availability": "Present in the current-vintage archive; historical availability at event time is unverified.",
+        "evidence_url": "https://www.ncei.noaa.gov/sites/default/files/2026-10/Storm%20Events%20Database%20Bulk%20Direct%20Download%20Documentation.pdf",
+        "meaning": "Month in which the event occurred.",
+        "name": "MONTH_NAME"
+      },
+      {
+        "availability": "Present in the current-vintage archive as decimal degrees; historical availability at event time is unverified.",
+        "evidence_url": "https://www.ncei.noaa.gov/sites/default/files/2026-10/Storm%20Events%20Database%20Bulk%20Direct%20Download%20Documentation.pdf",
+        "meaning": "Event start latitude in decimal degrees.",
+        "name": "BEGIN_LAT"
+      },
+      {
+        "availability": "Present in the current-vintage archive as decimal degrees; historical availability at event time is unverified.",
+        "evidence_url": "https://www.ncei.noaa.gov/sites/default/files/2026-10/Storm%20Events%20Database%20Bulk%20Direct%20Download%20Documentation.pdf",
+        "meaning": "Event start longitude in decimal degrees.",
+        "name": "BEGIN_LON"
+      },
+      {
+        "availability": "Recorded reporting source may have been updated after the event; availability at decision time is unverified.",
+        "evidence_url": "https://www.ncei.noaa.gov/sites/default/files/2026-10/Storm%20Events%20Database%20Bulk%20Direct%20Download%20Documentation.pdf",
+        "meaning": "Reporting source recorded in Storm Data, for example trained spotter, public, or law enforcement.",
+        "name": "SOURCE"
+      }
+    ],
+    "outcome_horizon": "The NWS post-event damage survey, typically completed within days; the database records the highest EF rating along the event path.",
+    "population": "Storm Events Database tornado events with EVENT_TYPE exactly 'Tornado' and BEGIN_DATE_TIME from 2007-01-01 through 2025-12-31, a TOR_F_SCALE in EF0-EF5, a U.S. state or territory value in STATE, and nonmissing BEGIN_LAT, BEGIN_LON and BEGIN_DATE_TIME. Events with blank or unrecognized TOR_F_SCALE are excluded rather than assigned a negative label; missing location or time is excluded. The current-vintage STATE field carries full state and territory names such as TEXAS and PUERTO RICO.",
+    "prediction_time": "BEGIN_DATE_TIME in local time, used as the first-report decision proxy because the publisher does not record a separate first-report timestamp; only fields reported at or before that instant are intended inputs.",
+    "question": "At the moment a U.S. tornado is first reported, will the post-event damage survey assign it an EF2 or stronger rating?",
+    "simple_references": "National EF2+ base rate; state-by-month base rate; majority class EF0/EF1. Persistence is not applicable because tornado events are not repeated entities.",
+    "split_policy": "Fixed chronological boundaries by BEGIN_DATE_TIME: train 2007-01-01 to 2018-12-31; eval 2019-01-01 to 2021-12-31; holdout 2022-01-01 to 2025-12-31. Drop the first 7 days of eval and holdout as an embargo to reduce same-outbreak leakage.",
+    "target": "1 if TOR_F_SCALE is EF2, EF3, EF4, or EF5; 0 if EF0 or EF1; rows with blank or unknown TOR_F_SCALE are excluded.",
+    "usefulness": "At first report the EF rating is unknown and assigned only after a damage survey. A model must combine location, season, time of day, and reporting source to estimate the probability of significant damage. It is not a copied field because the label is post-survey and the features are pre-survey; SOURCE may have been updated after the event, a stated limitation."
+  },
+  "rows": {
+    "train": 16367,
+    "eval": 3987,
+    "holdout": 5691
+  },
+  "evaluation_contract": {
+    "access": "isolated_rows",
+    "cross_row_audit": {
+      "auxiliary_files_review": "Only the three declared CSVs are written; no fixture labels or auxiliary evaluation files.",
+      "probes": [],
+      "rationale": "Rows are independent tornado event records; no cross-row entity graph or auxiliary evaluation file is required for the frozen task."
+    },
+    "feature_evidence": {
+      "event_id": {
+        "availability": "Constructed at build time from data year and EVENT_ID; stable within the frozen archive, not an operational field.",
+        "source": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/",
+        "status": "assumed"
+      },
+      "BEGIN_DATE_TIME": {
+        "availability": "Present in the current-vintage archive; event-start local time used as a first-report proxy; no separate first-report timestamp exists.",
+        "source": "https://www.ncei.noaa.gov/sites/default/files/2026-10/Storm%20Events%20Database%20Bulk%20Direct%20Download%20Documentation.pdf",
+        "status": "assumed"
+      },
+      "STATE": {
+        "availability": "Present in the current-vintage archive as a full state or territory name; historical availability at event time is unverified.",
+        "source": "https://www.ncei.noaa.gov/sites/default/files/2026-10/Storm%20Events%20Database%20Bulk%20Direct%20Download%20Documentation.pdf",
+        "status": "assumed"
+      },
+      "CZ_NAME": {
+        "availability": "Present in the current-vintage archive; historical availability at event time is unverified.",
+        "source": "https://www.ncei.noaa.gov/sites/default/files/2026-10/Storm%20Events%20Database%20Bulk%20Direct%20Download%20Documentation.pdf",
+        "status": "assumed"
+      },
+      "CZ_TYPE": {
+        "availability": "Present in the current-vintage archive; C, Z, or M location type; historical availability at event time is unverified.",
+        "source": "https://www.ncei.noaa.gov/sites/default/files/2026-10/Storm%20Events%20Database%20Bulk%20Direct%20Download%20Documentation.pdf",
+        "status": "assumed"
+      },
+      "WFO": {
+        "availability": "Present in the current-vintage archive; historical availability at event time is unverified.",
+        "source": "https://www.ncei.noaa.gov/sites/default/files/2026-10/Storm%20Events%20Database%20Bulk%20Direct%20Download%20Documentation.pdf",
+        "status": "assumed"
+      },
+      "MONTH_NAME": {
+        "availability": "Present in the current-vintage archive; historical availability at event time is unverified.",
+        "source": "https://www.ncei.noaa.gov/sites/default/files/2026-10/Storm%20Events%20Database%20Bulk%20Direct%20Download%20Documentation.pdf",
+        "status": "assumed"
+      },
+      "BEGIN_LAT": {
+        "availability": "Present in the current-vintage archive as decimal degrees; historical availability at event time is unverified.",
+        "source": "https://www.ncei.noaa.gov/sites/default/files/2026-10/Storm%20Events%20Database%20Bulk%20Direct%20Download%20Documentation.pdf",
+        "status": "assumed"
+      },
+      "BEGIN_LON": {
+        "availability": "Present in the current-vintage archive as decimal degrees; historical availability at event time is unverified.",
+        "source": "https://www.ncei.noaa.gov/sites/default/files/2026-10/Storm%20Events%20Database%20Bulk%20Direct%20Download%20Documentation.pdf",
+        "status": "assumed"
+      },
+      "SOURCE": {
+        "availability": "Recorded reporting source may have been updated after the event; availability at decision time is unverified.",
+        "source": "https://www.ncei.noaa.gov/sites/default/files/2026-10/Storm%20Events%20Database%20Bulk%20Direct%20Download%20Documentation.pdf",
+        "status": "assumed"
+      }
+    },
+    "limitations": [
+      "The current-vintage archive does not prove which fields were available at the historical first-report instant; feature timing is assumed from published field semantics.",
+      "No separate first-report timestamp is published; BEGIN_DATE_TIME is an event-start proxy and some reports may have arrived later.",
+      "SOURCE is the recorded reporting source and may have been updated after the event.",
+      "EF ratings are post-survey and depend on damage surveys and population/damage indicators; rural tornadoes may be underrated.",
+      "Storm Events includes only events meeting reporting criteria, so the population is a selected sample of all tornadoes.",
+      "Tornadoes in the same outbreak are correlated; 7-day embargoes reduce but do not eliminate cross-split dependence.",
+      "Archive creation stamps are current-vintage; selecting the latest cYYYYMMDD per data year is reproducible only for the listing used at build time.",
+      "No persistence reference applies because tornado events are not repeated entities.",
+      "Rows with blank or unknown TOR_F_SCALE are excluded rather than treated as negative labels."
+    ],
+    "selection": {
+      "evidence": "Frozen population uses EVENT_TYPE, TOR_F_SCALE availability, BEGIN_DATE_TIME, STATE, and coordinates; chronological split with 7-day embargoes. Unknown TOR_F_SCALE rows are excluded, not assigned negative labels.",
+      "kind": "prediction_time"
+    },
+    "training_label_timing": "unverified",
+    "use": "retrospective_research",
+    "vintage": {
+      "evidence": "Current-vintage NCEI Storm Events archive with the latest cYYYYMMDD creation stamp selected for each data year at build time.",
+      "kind": "current_snapshot"
+    }
+  },
+  "limitations": [
+    "The database does not record the first-report timestamp; BEGIN_DATE_TIME is used as a proxy, and some reports may have arrived after the event began.",
+    "SOURCE is the reporting source recorded in Storm Data and may have been updated after the event; it is not guaranteed to be known at the exact start.",
+    "Tornadoes in the same outbreak are correlated; the 7-day embargo reduces but does not eliminate cross-split dependence.",
+    "EF ratings depend on damage surveys and on population/damage indicators; rural tornadoes may be underrated.",
+    "Storm Data includes only events meeting reporting criteria, so the population is a selected sample of all tornadoes.",
+    "Some Storm Data narratives incorporate third-party reports; this task uses only structured event fields and excludes narratives.",
+    "The database is updated; pin a fixed cYYYYMMDD creation stamp for reproducibility.",
+    "Pre-2007 F-scale events are excluded to avoid mixing scales.",
+    "This is a current-vintage retrospective compilation, not a historical operational feed; it does not prove what was operationally available at the time.",
+    "The current-vintage archive does not prove which fields were available at the historical first-report instant; feature timing is assumed from published field semantics.",
+    "No separate first-report timestamp is published; BEGIN_DATE_TIME is an event-start proxy and some reports may have arrived later.",
+    "SOURCE is the recorded reporting source and may have been updated after the event.",
+    "EF ratings are post-survey and depend on damage surveys and population/damage indicators; rural tornadoes may be underrated.",
+    "Storm Events includes only events meeting reporting criteria, so the population is a selected sample of all tornadoes.",
+    "Tornadoes in the same outbreak are correlated; 7-day embargoes reduce but do not eliminate cross-split dependence.",
+    "Archive creation stamps are current-vintage; selecting the latest cYYYYMMDD per data year is reproducible only for the listing used at build time.",
+    "No persistence reference applies because tornado events are not repeated entities.",
+    "Rows with blank or unknown TOR_F_SCALE are excluded rather than treated as negative labels.",
+    "No uncertainty interval; observed differences do not establish universal headroom"
+  ],
+  "qualification": {
+    "gate_version": "1.6.1",
+    "ok": true
+  }
+}

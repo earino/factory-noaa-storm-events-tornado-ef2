@@ -1,0 +1,107 @@
+{
+  "checks": [
+    {
+      "check": "Directory listing has one details archive for each frozen data year",
+      "observed": "years found: [1950, 1951, 1952, 1953, 1954, 1955, 1956, 1957, 1958, 1959, 1960, 1961, 1962, 1963, 1964, 1965, 1966, 1967, 1968, 1969, 1970, 1971, 1972, 1973, 1974, 1975, 1976, 1977, 1978, 1979, 1980, 1981, 1982, 1983, 1984, 1985, 1986, 1987, 1988, 1989, 1990, 1991, 1992, 1993, 1994, 1995, 1996, 1997, 1998, 1999, 2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026]; missing: []",
+      "expected": "details archives for every year 2007 through 2025",
+      "passed": true
+    },
+    {
+      "check": "Selected the latest creation stamp in the listing for each data year",
+      "observed": "2007:StormEvents_details-ftp_v1.0_d2007_c20261119.csv.gz; 2008:StormEvents_details-ftp_v1.0_d2008_c20260323.csv.gz; 2009:StormEvents_details-ftp_v1.0_d2009_c20261119.csv.gz; 2010:StormEvents_details-ftp_v1.0_d2010_c20261119.csv.gz; 2011:StormEvents_details-ftp_v1.0_d2011_c20261119.csv.gz; 2012:StormEvents_details-ftp_v1.0_d2012_c20261119.csv.gz; 2013:StormEvents_details-ftp_v1.0_d2013_c20260323.csv.gz; 2014:StormEvents_details-ftp_v1.0_d2014_c20260323.csv.gz; 2015:StormEvents_details-ftp_v1.0_d2015_c20260323.csv.gz; 2016:StormEvents_details-ftp_v1.0_d2016_c20261119.csv.gz; 2017:StormEvents_details-ftp_v1.0_d2017_c20261119.csv.gz; 2018:StormEvents_details-ftp_v1.0_d2018_c20261119.csv.gz; 2019:StormEvents_details-ftp_v1.0_d2019_c20261119.csv.gz; 2020:StormEvents_details-ftp_v1.0_d2020_c20261119.csv.gz; 2021:StormEvents_details-ftp_v1.0_d2021_c20261119.csv.gz; 2022:StormEvents_details-ftp_v1.0_d2022_c20261119.csv.gz; 2023:StormEvents_details-ftp_v1.0_d2023_c20261119.csv.gz; 2024:StormEvents_details-ftp_v1.0_d2024_c20261119.csv.gz; 2025:StormEvents_details-ftp_v1.0_d2025_c20261119.csv.gz",
+      "expected": "latest cYYYYMMDD details archive per data year in the current listing",
+      "passed": true
+    },
+    {
+      "check": "Selected archive members contain every required publisher field",
+      "observed": "checked 19 files; all required columns present",
+      "expected": "required columns ['EVENT_TYPE', 'TOR_F_SCALE', 'EVENT_ID', 'STATE', 'CZ_NAME', 'CZ_TYPE', 'WFO', 'BEGIN_DATE_TIME', 'MONTH_NAME', 'BEGIN_LAT', 'BEGIN_LON', 'SOURCE']",
+      "passed": true
+    },
+    {
+      "check": "Tornado rows found in selected archives",
+      "observed": "total 27734; by year {2007: 1242, 2008: 1954, 2009: 1273, 2010: 1451, 2011: 2074, 2012: 1059, 2013: 1053, 2014: 1064, 2015: 1320, 2016: 1081, 2017: 1667, 2018: 1270, 2019: 1740, 2020: 1253, 2021: 1545, 2022: 1384, 2023: 1522, 2024: 2138, 2025: 1644}",
+      "expected": "at least one tornado row in each data year",
+      "passed": true
+    },
+    {
+      "check": "Rows retained after frozen population filters",
+      "observed": "total 26071; by year {2007: 1220, 2008: 1954, 2009: 1273, 2010: 1451, 2011: 2074, 2012: 1059, 2013: 1053, 2014: 1064, 2015: 1320, 2016: 1049, 2017: 1598, 2018: 1252, 2019: 1541, 2020: 1136, 2021: 1314, 2022: 1213, 2023: 1252, 2024: 1859, 2025: 1389}",
+      "expected": "at least one retained row in each data year",
+      "passed": true
+    },
+    {
+      "check": "Constructed columns exactly match declared IDs, time, features, and target",
+      "observed": "['event_id', 'BEGIN_DATE_TIME', 'STATE', 'CZ_NAME', 'CZ_TYPE', 'WFO', 'MONTH_NAME', 'BEGIN_LAT', 'BEGIN_LON', 'SOURCE', 'ef2_plus']",
+      "expected": "['event_id', 'BEGIN_DATE_TIME', 'STATE', 'CZ_NAME', 'CZ_TYPE', 'WFO', 'MONTH_NAME', 'BEGIN_LAT', 'BEGIN_LON', 'SOURCE', 'ef2_plus']",
+      "passed": true
+    },
+    {
+      "check": "Target column contains binary 0/1 labels",
+      "observed": "[0, 1]; unknown or blank TOR_F_SCALE excluded 1654",
+      "expected": "[0, 1] with both classes present",
+      "passed": true
+    },
+    {
+      "check": "Stable event_id values are unique across the full population",
+      "observed": "0 duplicates; sample []",
+      "expected": "0 duplicate event_id values",
+      "passed": true
+    },
+    {
+      "check": "Declared feature columns are populated from source fields",
+      "observed": "nonempty counts {'STATE': 26071, 'CZ_NAME': 26071, 'CZ_TYPE': 26071, 'WFO': 26071, 'BEGIN_DATE_TIME': 26071, 'MONTH_NAME': 26071, 'BEGIN_LAT': 26071, 'BEGIN_LON': 26071, 'SOURCE': 26071}; missing counts {'STATE': 0, 'CZ_NAME': 0, 'CZ_TYPE': 0, 'WFO': 0, 'BEGIN_DATE_TIME': 0, 'MONTH_NAME': 0, 'BEGIN_LAT': 0, 'BEGIN_LON': 0, 'SOURCE': 0}",
+      "expected": "every declared feature has at least one nonempty value; missingness is retained, not imputed as zero",
+      "passed": true
+    },
+    {
+      "check": "Included STATE values are U.S. state or territory values",
+      "observed": "distinct 54: ['ALABAMA', 'ALASKA', 'ARIZONA', 'ARKANSAS', 'CALIFORNIA', 'COLORADO', 'CONNECTICUT', 'DELAWARE', 'DISTRICT OF COLUMBIA', 'FLORIDA', 'GEORGIA', 'HAWAII', 'IDAHO', 'IL', 'ILLINOIS', 'INDIANA', 'IOWA', 'KANSAS', 'KENTUCKY', 'LOUISIANA', 'MAINE', 'MARYLAND', 'MASSACHUSETTS', 'MICHIGAN', 'MINNESOTA', 'MISSISSIPPI', 'MISSOURI', 'MONTANA', 'NEBRASKA', 'NEVADA', 'NEW HAMPSHIRE', 'NEW JERSEY', 'NEW MEXICO', 'NEW YORK', 'NORTH CAROLINA', 'NORTH DAKOTA', 'OHIO', 'OKLAHOMA', 'OREGON', 'PENNSYLVANIA', 'PUERTO RICO', 'RHODE ISLAND', 'SOUTH CAROLINA', 'SOUTH DAKOTA', 'TENNESSEE', 'TEXAS', 'UTAH', 'VERMONT', 'VIRGIN ISLANDS', 'VIRGINIA', 'WASHINGTON', 'WEST VIRGINIA', 'WISCONSIN', 'WYOMING']; non-U.S. tornado rows excluded 0",
+      "expected": "subset of frozen U.S. state/territory names or postal abbreviations",
+      "passed": true
+    },
+    {
+      "check": "Included rows have parsed BEGIN_DATE_TIME",
+      "observed": "included 26071; excluded parse failures among tornado rows 0",
+      "expected": "every included row has a nonempty parsed local event time",
+      "passed": true
+    },
+    {
+      "check": "BEGIN_LAT and BEGIN_LON are decimal degrees within valid global ranges",
+      "observed": "lat [17.7212, 61.13]; lon [-159.6577, -64.7151]; excluded bad or missing coordinate rows 9",
+      "expected": "degrees within [-90, 90] and [-180, 180]",
+      "passed": true,
+      "kind": "unit"
+    },
+    {
+      "check": "All retained rows fall into a fixed split or the declared embargo",
+      "observed": "split rows 26045; embargo eval 4; embargo holdout 22; retained total 26071",
+      "expected": "no retained row outside the fixed windows",
+      "passed": true
+    },
+    {
+      "check": "Fixed half-open split windows are nonempty and honor 7-day embargoes",
+      "observed": "train 16367 max 2018-12-31T15:38:00; eval 3987 min 2019-01-08T10:20:00 max 2021-12-31T17:39:00; holdout 5691 min 2022-01-08T15:55:00; dropped embargo rows eval 4 holdout 22",
+      "expected": "nonempty train, eval and holdout; train before 2019; eval from 2019-01-08 to before 2022; holdout from 2022-01-08 onward",
+      "passed": true
+    },
+    {
+      "check": "Every split has positive and negative labels",
+      "observed": "positive counts {'train': 2165, 'eval': 497, 'holdout': 858} of {'train': 16367, 'eval': 3987, 'holdout': 5691}",
+      "expected": "positive count greater than zero and negative count greater than zero in each split",
+      "passed": true
+    },
+    {
+      "check": "Each split is sorted deterministically by event time and event_id",
+      "observed": "time monotonic True; ids unique True",
+      "expected": "ascending BEGIN_DATE_TIME then event_id",
+      "passed": true
+    },
+    {
+      "check": "Three declared CSV paths are written",
+      "observed": "/output/extract/public/train.csv; /output/extract/public/eval.csv; /output/extract/private/holdout.csv",
+      "expected": "public/train.csv, public/eval.csv, private/holdout.csv",
+      "passed": true
+    }
+  ]
+}

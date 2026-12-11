@@ -1,0 +1,156 @@
+{
+  "publisher-terms.snapshot": {
+    "url": "https://data.ngdc.noaa.gov/ngdcinfo/privacy.html",
+    "bytes": 19821,
+    "sha256": "472f577c9f53d5f54782f71a9e6a110b694b9e8b4fd33fcb26a4bc4e6417e999",
+    "retrieved_at_unix": 1797013332.0248132,
+    "transport_attempts": 1
+  },
+  "publisher-documentation.snapshot": {
+    "url": "https://www.ncei.noaa.gov/sites/default/files/2026-10/Storm%20Events%20Database%20Bulk%20Direct%20Download%20Documentation.pdf",
+    "bytes": 1517636,
+    "sha256": "2ab0acb9d46410d2f1344ee3084613528a9b2e34e911d1d448256977adae2e29",
+    "retrieved_at_unix": 1797013334.0808113,
+    "transport_attempts": 1
+  },
+  "stormevents_csvfiles_index.html": {
+    "url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/",
+    "bytes": 74619,
+    "sha256": "3e4fcc82d36f624d9e6b0a73fccbaf0e1455421b8d158d3369426cc4e1f0992a",
+    "retrieved_at_unix": 1797013335.5644293,
+    "transport_attempts": 1
+  },
+  "StormEvents_details-ftp_v1.0_d2007_c20261119.csv.gz": {
+    "url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2007_c20261119.csv.gz",
+    "bytes": 11312416,
+    "sha256": "a0b3d8e793554ffd93cf75715c9b035dc5a3d7021f436cc3ac272f13a82e4e0d",
+    "retrieved_at_unix": 1797013339.1589396,
+    "transport_attempts": 1
+  },
+  "StormEvents_details-ftp_v1.0_d2008_c20260323.csv.gz": {
+    "url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2008_c20260323.csv.gz",
+    "bytes": 12276398,
+    "sha256": "c97260e82760b17bc571d55e1ca1f5073ccc0558b774313d46dddc3e1ef39b37",
+    "retrieved_at_unix": 1797013341.9387777,
+    "transport_attempts": 1
+  },
+  "StormEvents_details-ftp_v1.0_d2009_c20261119.csv.gz": {
+    "url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2009_c20261119.csv.gz",
+    "bytes": 11815699,
+    "sha256": "88b3cfe2abe118b357e1ccb1921ffa131459d9366b476b851212756893e453c2",
+    "retrieved_at_unix": 1797013344.707752,
+    "transport_attempts": 1
+  },
+  "StormEvents_details-ftp_v1.0_d2010_c20261119.csv.gz": {
+    "url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2010_c20261119.csv.gz",
+    "bytes": 13486492,
+    "sha256": "7877ae748a28b977d0a9c823417b617b5e2be4381d40973f7fa83650769c2fcd",
+    "retrieved_at_unix": 1797013347.8595772,
+    "transport_attempts": 1
+  },
+  "StormEvents_details-ftp_v1.0_d2011_c20261119.csv.gz": {
+    "url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2011_c20261119.csv.gz",
+    "bytes": 18963058,
+    "sha256": "4d6802bd04e04a8dad0474e601ea4de311c09504ce461bfab41fcbfa50c2c873",
+    "retrieved_at_unix": 1797013351.3728642,
+    "transport_attempts": 1
+  },
+  "StormEvents_details-ftp_v1.0_d2012_c20261119.csv.gz": {
+    "url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2012_c20261119.csv.gz",
+    "bytes": 14639048,
+    "sha256": "37758b9110746dac884c5c6a66353039874949ffd01f82de2f5b884b46164f5e",
+    "retrieved_at_unix": 1797013354.4603305,
+    "transport_attempts": 1
+  },
+  "StormEvents_details-ftp_v1.0_d2013_c20260323.csv.gz": {
+    "url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2013_c20260323.csv.gz",
+    "bytes": 11725909,
+    "sha256": "4fa4036ed1c7ea9a779d5a5841d18de08596c423920189a9e6173488d1a98260",
+    "retrieved_at_unix": 1797013357.0889301,
+    "transport_attempts": 1
+  },
+  "StormEvents_details-ftp_v1.0_d2014_c20260323.csv.gz": {
+    "url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2014_c20260323.csv.gz",
+    "bytes": 11084754,
+    "sha256": "410b457b1b9628cfd63292848a626482a88714c8bd8c45d56a0469f9de05d078",
+    "retrieved_at_unix": 1797013359.8729699,
+    "transport_attempts": 1
+  },
+  "StormEvents_details-ftp_v1.0_d2015_c20260323.csv.gz": {
+    "url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2015_c20260323.csv.gz",
+    "bytes": 10041550,
+    "sha256": "c4a5a24b8c69ad2b6b867790ce298f5b642a60516c9fce5550a8d2f67cd7bf2e",
+    "retrieved_at_unix": 1797013362.4641128,
+    "transport_attempts": 1
+  },
+  "StormEvents_details-ftp_v1.0_d2016_c20261119.csv.gz": {
+    "url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2016_c20261119.csv.gz",
+    "bytes": 11389112,
+    "sha256": "dfbc09a108a6b25e6bd70439521ad908337c6a93d8f0dd90f19bf9d233e38817",
+    "retrieved_at_unix": 1797013365.283135,
+    "transport_attempts": 1
+  },
+  "StormEvents_details-ftp_v1.0_d2017_c20261119.csv.gz": {
+    "url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2017_c20261119.csv.gz",
+    "bytes": 11838600,
+    "sha256": "d52889d1a7c2d7ed735b8cd9822ea5799b7de1b16e3c32b2afdc32ecc0e8ff74",
+    "retrieved_at_unix": 1797013368.9658709,
+    "transport_attempts": 1
+  },
+  "StormEvents_details-ftp_v1.0_d2018_c20261119.csv.gz": {
+    "url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2018_c20261119.csv.gz",
+    "bytes": 12998862,
+    "sha256": "a78e6af4c2d1d611668ba91a184ada57bc0bd3198a85e7401ce483069105fca4",
+    "retrieved_at_unix": 1797013371.6900568,
+    "transport_attempts": 1
+  },
+  "StormEvents_details-ftp_v1.0_d2019_c20261119.csv.gz": {
+    "url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2019_c20261119.csv.gz",
+    "bytes": 14633413,
+    "sha256": "35ae6ee519ff19e057ada1f55e42e3e86a7faaeebee3e48390c82a36f639f939",
+    "retrieved_at_unix": 1797013374.7352614,
+    "transport_attempts": 1
+  },
+  "StormEvents_details-ftp_v1.0_d2020_c20261119.csv.gz": {
+    "url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2020_c20261119.csv.gz",
+    "bytes": 13501900,
+    "sha256": "7f154656d057a24e37fb4d67d1825b5ba6357387fa0b8057e0cc9e2335647738",
+    "retrieved_at_unix": 1797013377.6262321,
+    "transport_attempts": 1
+  },
+  "StormEvents_details-ftp_v1.0_d2021_c20261119.csv.gz": {
+    "url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2021_c20261119.csv.gz",
+    "bytes": 13590067,
+    "sha256": "152e89ea4fae613ebe7a572451fc147da4f996d4956118f6d5b9f5044d6b06c8",
+    "retrieved_at_unix": 1797013380.4975548,
+    "transport_attempts": 1
+  },
+  "StormEvents_details-ftp_v1.0_d2022_c20261119.csv.gz": {
+    "url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2022_c20261119.csv.gz",
+    "bytes": 15228337,
+    "sha256": "9dc456141499b46593c2598c05cf95bf4d4c19d24066368aacff61005bb2bdd1",
+    "retrieved_at_unix": 1797013384.9321384,
+    "transport_attempts": 1
+  },
+  "StormEvents_details-ftp_v1.0_d2023_c20261119.csv.gz": {
+    "url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2023_c20261119.csv.gz",
+    "bytes": 16415689,
+    "sha256": "731b7c9e73900a815f0352f65c469903976f1c971614963eb5cd37196d0b47a4",
+    "retrieved_at_unix": 1797013388.0589945,
+    "transport_attempts": 1
+  },
+  "StormEvents_details-ftp_v1.0_d2024_c20261119.csv.gz": {
+    "url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2024_c20261119.csv.gz",
+    "bytes": 15978220,
+    "sha256": "c8cd847ae2e0feaf6966b531e2d221cc0649f76393953ca3ba2d1443ff7a1cfb",
+    "retrieved_at_unix": 1797013391.253148,
+    "transport_attempts": 1
+  },
+  "StormEvents_details-ftp_v1.0_d2025_c20261119.csv.gz": {
+    "url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2025_c20261119.csv.gz",
+    "bytes": 15571365,
+    "sha256": "dfa4627401446932774886035c4921f339ca74fe69d505bed319751553d739b9",
+    "retrieved_at_unix": 1797013396.7376459,
+    "transport_attempts": 1
+  }
+}

@@ -1,0 +1,316 @@
+{
+  "artifact_version": "f3829a9bc32f47f205540b15ff914aaf86b74582df9ade380fc4bde38e5276ca",
+  "assets": {
+    "LICENSE-EVIDENCE.json": {
+      "bytes": 804,
+      "download": "https://github.com/earino/factory-noaa-storm-events-tornado-ef2/releases/download/v-ad2053fc8667430c/LICENSE-EVIDENCE.json",
+      "hf_path": "LICENSE-EVIDENCE.json",
+      "sha256": "372a2d33e89576f1cba34bdcad08b4933d0ce3cfa2b412163065efffa62368b9"
+    },
+    "LICENSE.md": {
+      "bytes": 1163,
+      "download": "https://github.com/earino/factory-noaa-storm-events-tornado-ef2/releases/download/v-ad2053fc8667430c/LICENSE.md",
+      "hf_path": "LICENSE.md",
+      "sha256": "c7659cebaea7abfff72c8aa99c662f22263276b3c3c02a07d6015a0b31d987fd"
+    },
+    "README.md": {
+      "bytes": 4564,
+      "download": "https://github.com/earino/factory-noaa-storm-events-tornado-ef2/releases/download/v-ad2053fc8667430c/README.md",
+      "hf_path": "README.md",
+      "sha256": "fce2e02ee3775a25f6293e5c30d21c544e43f9f0753b6e671ec90feeaad648e1"
+    },
+    "SOURCES.json": {
+      "bytes": 7944,
+      "download": "https://github.com/earino/factory-noaa-storm-events-tornado-ef2/releases/download/v-ad2053fc8667430c/SOURCES.json",
+      "hf_path": "SOURCES.json",
+      "sha256": "10ab8f254e9c91649526fe4bc4998f20bfed171d577e037bf2055698ff478414"
+    },
+    "evaluation.json": {
+      "bytes": 2290,
+      "download": "https://github.com/earino/factory-noaa-storm-events-tornado-ef2/releases/download/v-ad2053fc8667430c/evaluation.json",
+      "hf_path": "evaluation.json",
+      "sha256": "8d3a5deb8055188dfb5976cd530e9adf3f6957eec4fdd1440b2df6060718e9bf"
+    },
+    "extract__meta.json": {
+      "bytes": 1255,
+      "download": "https://github.com/earino/factory-noaa-storm-events-tornado-ef2/releases/download/v-ad2053fc8667430c/extract__meta.json",
+      "hf_path": "extract/meta.json",
+      "sha256": "1e9b4f0866b4f48109b5047339a3f21b2a33e866126af14afb52df5c7f7e8b6b"
+    },
+    "extract__private__holdout.csv": {
+      "bytes": 555476,
+      "download": "https://github.com/earino/factory-noaa-storm-events-tornado-ef2/releases/download/v-ad2053fc8667430c/extract__private__holdout.csv",
+      "hf_path": "extract/private/holdout.csv",
+      "sha256": "2c7cfc13b54bac73bdfa981834fe991787405b203b5b67a255409cf8fbdfec8a"
+    },
+    "extract__public__eval.csv": {
+      "bytes": 388202,
+      "download": "https://github.com/earino/factory-noaa-storm-events-tornado-ef2/releases/download/v-ad2053fc8667430c/extract__public__eval.csv",
+      "hf_path": "extract/public/eval.csv",
+      "sha256": "3932c6cd07c0e82ba25e65664a22503ecbbec961790d602d2a475aad945ccf92"
+    },
+    "extract__public__train.csv": {
+      "bytes": 1573230,
+      "download": "https://github.com/earino/factory-noaa-storm-events-tornado-ef2/releases/download/v-ad2053fc8667430c/extract__public__train.csv",
+      "hf_path": "extract/public/train.csv",
+      "sha256": "afbe99fb34c16996a16856cdc69a7cd17b41de65133763bfb94bdec9229b20a8"
+    },
+    "extract__quality.json": {
+      "bytes": 15599,
+      "download": "https://github.com/earino/factory-noaa-storm-events-tornado-ef2/releases/download/v-ad2053fc8667430c/extract__quality.json",
+      "hf_path": "extract/quality.json",
+      "sha256": "b99a73f667f27b2a3a536e99639808d3068564cbdcd92b7918e81d959d88cce1"
+    },
+    "get_dataset.py": {
+      "bytes": 3680,
+      "download": "https://github.com/earino/factory-noaa-storm-events-tornado-ef2/releases/download/v-ad2053fc8667430c/get_dataset.py",
+      "hf_path": "get_dataset.py",
+      "sha256": "fad89222d50f9d9709225c34909be74c591df409c08b8b5951eba9d3cadfdd48"
+    },
+    "qualification.json": {
+      "bytes": 16826,
+      "download": "https://github.com/earino/factory-noaa-storm-events-tornado-ef2/releases/download/v-ad2053fc8667430c/qualification.json",
+      "hf_path": "qualification.json",
+      "sha256": "9c3d0014e013339f02692078e7287c3f1d13cc8ffefab33659d750521126d061"
+    },
+    "reproduction__LICENSE-CC0-1.0.txt": {
+      "bytes": 7048,
+      "download": "https://github.com/earino/factory-noaa-storm-events-tornado-ef2/releases/download/v-ad2053fc8667430c/reproduction__LICENSE-CC0-1.0.txt",
+      "hf_path": "reproduction/LICENSE-CC0-1.0.txt",
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499"
+    },
+    "reproduction__LICENSE-MIT.txt": {
+      "bytes": 1124,
+      "download": "https://github.com/earino/factory-noaa-storm-events-tornado-ef2/releases/download/v-ad2053fc8667430c/reproduction__LICENSE-MIT.txt",
+      "hf_path": "reproduction/LICENSE-MIT.txt",
+      "sha256": "56b932ff064e5da113ae10175c8546325f64f26e1ece71683ffcbf8b2304fe1c"
+    },
+    "reproduction__artifact_scrub.py": {
+      "bytes": 11369,
+      "download": "https://github.com/earino/factory-noaa-storm-events-tornado-ef2/releases/download/v-ad2053fc8667430c/reproduction__artifact_scrub.py",
+      "hf_path": "reproduction/artifact_scrub.py",
+      "sha256": "8c663253e691a7b8751f9c853b40a3752a833360caafb1ea8e8f534e64af4b68"
+    },
+    "reproduction__build.py": {
+      "bytes": 15925,
+      "download": "https://github.com/earino/factory-noaa-storm-events-tornado-ef2/releases/download/v-ad2053fc8667430c/reproduction__build.py",
+      "hf_path": "reproduction/build.py",
+      "sha256": "4d961c40f23d9f8db44dd6da07cd52c76727ca8d4a12fe0d4a64ca298e41869a"
+    },
+    "reproduction__construction.json": {
+      "bytes": 16258,
+      "download": "https://github.com/earino/factory-noaa-storm-events-tornado-ef2/releases/download/v-ad2053fc8667430c/reproduction__construction.json",
+      "hf_path": "reproduction/construction.json",
+      "sha256": "02dc335506a189b098eaff87ba6dc352c613f7f5360bf7eac8dbf56fa8d56ee0"
+    },
+    "reproduction__dataset_package.py": {
+      "bytes": 7927,
+      "download": "https://github.com/earino/factory-noaa-storm-events-tornado-ef2/releases/download/v-ad2053fc8667430c/reproduction__dataset_package.py",
+      "hf_path": "reproduction/dataset_package.py",
+      "sha256": "c2364defe58dcc99322be59a1bb04894ce00e823ce37afeb37bc31012f744327"
+    },
+    "reproduction__dataset_run.py": {
+      "bytes": 12381,
+      "download": "https://github.com/earino/factory-noaa-storm-events-tornado-ef2/releases/download/v-ad2053fc8667430c/reproduction__dataset_run.py",
+      "hf_path": "reproduction/dataset_run.py",
+      "sha256": "8085fae14d6e93b852e692e18c1ef72113a3601f48f78901b6d1ae6db278de57"
+    },
+    "reproduction__get_dataset.py": {
+      "bytes": 3680,
+      "download": "https://github.com/earino/factory-noaa-storm-events-tornado-ef2/releases/download/v-ad2053fc8667430c/reproduction__get_dataset.py",
+      "hf_path": "reproduction/get_dataset.py",
+      "sha256": "fad89222d50f9d9709225c34909be74c591df409c08b8b5951eba9d3cadfdd48"
+    },
+    "reproduction__leakage_battery.py": {
+      "bytes": 17379,
+      "download": "https://github.com/earino/factory-noaa-storm-events-tornado-ef2/releases/download/v-ad2053fc8667430c/reproduction__leakage_battery.py",
+      "hf_path": "reproduction/leakage_battery.py",
+      "sha256": "adbf7ee0aca0012b78cc1f1e4aeb968a23717cae30f66a02e080215e75f830e3"
+    },
+    "reproduction__provenance.json": {
+      "bytes": 573,
+      "download": "https://github.com/earino/factory-noaa-storm-events-tornado-ef2/releases/download/v-ad2053fc8667430c/reproduction__provenance.json",
+      "hf_path": "reproduction/provenance.json",
+      "sha256": "7ae4c5059a35f90efa35f61d3df6a31622a301ef6aeafea34668f971996af4c4"
+    },
+    "reproduction__qualify_dataset.py": {
+      "bytes": 66067,
+      "download": "https://github.com/earino/factory-noaa-storm-events-tornado-ef2/releases/download/v-ad2053fc8667430c/reproduction__qualify_dataset.py",
+      "hf_path": "reproduction/qualify_dataset.py",
+      "sha256": "bff6d43d0904182e2612c32bab702e41addbf389904a236c209e78be39e37a6b"
+    },
+    "reproduction__recovery_recipes.py": {
+      "bytes": 17609,
+      "download": "https://github.com/earino/factory-noaa-storm-events-tornado-ef2/releases/download/v-ad2053fc8667430c/reproduction__recovery_recipes.py",
+      "hf_path": "reproduction/recovery_recipes.py",
+      "sha256": "f64c542fcda232169c95ace17421b45275194b934938c0ea4c9b68e6f844ad0e"
+    },
+    "reproduction__requirements.txt": {
+      "bytes": 160,
+      "download": "https://github.com/earino/factory-noaa-storm-events-tornado-ef2/releases/download/v-ad2053fc8667430c/reproduction__requirements.txt",
+      "hf_path": "reproduction/requirements.txt",
+      "sha256": "5c72f3268174d20364624f76680e189c408a05dba2e7b8cfe12d077b3865e7f0"
+    },
+    "reproduction__source.json": {
+      "bytes": 12039,
+      "download": "https://github.com/earino/factory-noaa-storm-events-tornado-ef2/releases/download/v-ad2053fc8667430c/reproduction__source.json",
+      "hf_path": "reproduction/source.json",
+      "sha256": "590ca8dc36ce1479dbdfa9a209dc51815f2f167a5f469d3443a229d257dd428f"
+    },
+    "reproduction__source_io.py": {
+      "bytes": 5607,
+      "download": "https://github.com/earino/factory-noaa-storm-events-tornado-ef2/releases/download/v-ad2053fc8667430c/reproduction__source_io.py",
+      "hf_path": "reproduction/source_io.py",
+      "sha256": "0c60eed4968cd342148efbaac7e4fa98f00708d8e6c14c0929928687b9af1ea3"
+    },
+    "reproduction__train.py": {
+      "bytes": 2500,
+      "download": "https://github.com/earino/factory-noaa-storm-events-tornado-ef2/releases/download/v-ad2053fc8667430c/reproduction__train.py",
+      "hf_path": "reproduction/train.py",
+      "sha256": "a3c6bcf13735bc85c52129ded68f839090dffdc266ebc3810dc61b2e6ea5e7e8"
+    },
+    "reproduction__validate.py": {
+      "bytes": 1277,
+      "download": "https://github.com/earino/factory-noaa-storm-events-tornado-ef2/releases/download/v-ad2053fc8667430c/reproduction__validate.py",
+      "hf_path": "reproduction/validate.py",
+      "sha256": "b597e7f84fed614e64b4a86fbecbd6ec0145916a24d0d221a796586976418e7b"
+    },
+    "reproduction__validate.sh": {
+      "bytes": 482,
+      "download": "https://github.com/earino/factory-noaa-storm-events-tornado-ef2/releases/download/v-ad2053fc8667430c/reproduction__validate.sh",
+      "hf_path": "reproduction/validate.sh",
+      "sha256": "3f06ca48f11c2e05d331b4d8394284925de660c1d4b086d2f8243959e83b7e6d"
+    },
+    "source-checks.json": {
+      "bytes": 7859,
+      "download": "https://github.com/earino/factory-noaa-storm-events-tornado-ef2/releases/download/v-ad2053fc8667430c/source-checks.json",
+      "hf_path": "source-checks.json",
+      "sha256": "ec08d84c9f314f57ce7faef0f8569f11a692b605c9df886a3d1311d77eee64b4"
+    },
+    "source-snapshot.tar.gz": {
+      "bytes": 257539149,
+      "download": "https://github.com/earino/factory-noaa-storm-events-tornado-ef2/releases/download/v-ad2053fc8667430c/source-snapshot.tar.gz",
+      "hf_path": "source-snapshot.tar.gz",
+      "sha256": "f58e8c9e428ddf50c3364600699cf93e448c46047897ad2f6b7469f6b60f3973"
+    },
+    "verify_dataset.py": {
+      "bytes": 1276,
+      "download": "https://github.com/earino/factory-noaa-storm-events-tornado-ef2/releases/download/v-ad2053fc8667430c/verify_dataset.py",
+      "hf_path": "verify_dataset.py",
+      "sha256": "f4a4bb7f565cdbd075c520621f881876b491eaed91a5e6e70afb31e4753f9834"
+    }
+  },
+  "baseline": {
+    "metrics": {
+      "Validation calendar_identity auc": 0.593992032423769,
+      "Validation calendar_identity brier": 0.11896721950619919,
+      "Validation full_model auc": 0.6810770064513153,
+      "Validation full_model brier": 0.10586899213534648,
+      "Validation majority_prior auc": 0.5,
+      "Validation majority_prior brier": 0.1091743416660266
+    },
+    "scope": "Existing unmodified runner baseline on public validation only; no holdout scoring"
+  },
+  "configs": [],
+  "dataset": "noaa-storm-events-tornado-ef2",
+  "documents": [
+    [
+      "README.md",
+      "Loading and reproduction"
+    ],
+    [
+      "evaluation.json",
+      "Measured baseline"
+    ],
+    [
+      "LICENSE.md",
+      "Licence and attribution"
+    ]
+  ],
+  "domain": "NOAA National Centers for Environmental Information (NCEI)",
+  "evaluation_use": "retrospective_research",
+  "github_repository": "earino/factory-noaa-storm-events-tornado-ef2",
+  "hf_repository": "earino/factory-noaa-storm-events-tornado-ef2",
+  "licenses": {
+    "attribution": "NOAA National Centers for Environmental Information, Storm Events Database",
+    "citation": "NOAA National Centers for Environmental Information. Storm Events Database. https://www.ncei.noaa.gov/stormevents/.",
+    "code": "MIT",
+    "compilation_scope": "Our additional compilation rights only; upstream terms remain in force.",
+    "data_compilation": "CC0-1.0",
+    "source_data": "U.S. Government work - public domain in the United States (17 U.S.C. 105); foreign copyrights may apply; NCEI requests citation"
+  },
+  "limitations": [
+    "The database does not record the first-report timestamp; BEGIN_DATE_TIME is used as a proxy, and some reports may have arrived after the event began.",
+    "SOURCE is the reporting source recorded in Storm Data and may have been updated after the event; it is not guaranteed to be known at the exact start.",
+    "Tornadoes in the same outbreak are correlated; the 7-day embargo reduces but does not eliminate cross-split dependence.",
+    "EF ratings depend on damage surveys and on population/damage indicators; rural tornadoes may be underrated.",
+    "Storm Data includes only events meeting reporting criteria, so the population is a selected sample of all tornadoes.",
+    "Some Storm Data narratives incorporate third-party reports; this task uses only structured event fields and excludes narratives.",
+    "The database is updated; pin a fixed cYYYYMMDD creation stamp for reproducibility.",
+    "Pre-2007 F-scale events are excluded to avoid mixing scales.",
+    "This is a current-vintage retrospective compilation, not a historical operational feed; it does not prove what was operationally available at the time.",
+    "The current-vintage archive does not prove which fields were available at the historical first-report instant; feature timing is assumed from published field semantics.",
+    "No separate first-report timestamp is published; BEGIN_DATE_TIME is an event-start proxy and some reports may have arrived later.",
+    "SOURCE is the recorded reporting source and may have been updated after the event.",
+    "EF ratings are post-survey and depend on damage surveys and population/damage indicators; rural tornadoes may be underrated.",
+    "Storm Events includes only events meeting reporting criteria, so the population is a selected sample of all tornadoes.",
+    "Tornadoes in the same outbreak are correlated; 7-day embargoes reduce but do not eliminate cross-split dependence.",
+    "Archive creation stamps are current-vintage; selecting the latest cYYYYMMDD per data year is reproducible only for the listing used at build time.",
+    "No persistence reference applies because tornado events are not repeated entities.",
+    "Rows with blank or unknown TOR_F_SCALE are excluded rather than treated as negative labels.",
+    "No uncertainty interval; observed differences do not establish universal headroom"
+  ],
+  "post": {
+    "paragraphs": [
+      "At the moment a U.S. tornado is first reported, will the post-event damage survey assign it an EF2 or stronger rating?",
+      "Population: Storm Events Database tornado events with EVENT_TYPE exactly 'Tornado' and BEGIN_DATE_TIME from 2007-01-01 through 2025-12-31, a TOR_F_SCALE in EF0-EF5, a U.S. state or territory value in STATE, and nonmissing BEGIN_LAT, BEGIN_LON and BEGIN_DATE_TIME. Events with blank or unrecognized TOR_F_SCALE are excluded rather than assigned a negative label; missing location or time is excluded. The current-vintage STATE field carries full state and territory names such as TEXAS and PUERTO RICO.",
+      "Target: 1 if TOR_F_SCALE is EF2, EF3, EF4, or EF5; 0 if EF0 or EF1; rows with blank or unknown TOR_F_SCALE are excluded.",
+      "Prediction time: BEGIN_DATE_TIME in local time, used as the first-report decision proxy because the publisher does not record a separate first-report timestamp; only fields reported at or before that instant are intended inputs.",
+      "Splits: Fixed chronological boundaries by BEGIN_DATE_TIME: train 2007-01-01 to 2018-12-31; eval 2019-01-01 to 2021-12-31; holdout 2022-01-01 to 2025-12-31. Drop the first 7 days of eval and holdout as an embargo to reduce same-outbreak leakage.",
+      "Outcome horizon: The NWS post-event damage survey, typically completed within days; the database records the highest EF rating along the event path.",
+      "Inputs: STATE: State, territory, or marine-zone name where the event began; current-vintage Storm Events details carry full uppercase state and territory names in STATE.; CZ_NAME: County or parish, NWS public forecast-zone, or marine-zone name.; CZ_TYPE: Whether the location is a county C, NWS public forecast zone Z, or marine zone M.; WFO: NWS Weather Forecast Office county warning area in which the event occurred.; BEGIN_DATE_TIME: Event start date and time in local time, formatted from the publisher timestamp; used as the first-report decision proxy because no separate first-report timestamp is published.; MONTH_NAME: Month in which the event occurred.; BEGIN_LAT: Event start latitude in decimal degrees.; BEGIN_LON: Event start longitude in decimal degrees.; SOURCE: Reporting source recorded in Storm Data, for example trained spotter, public, or law enforcement."
+    ],
+    "title": "Noaa Storm Events Tornado EF2"
+  },
+  "publication_commits": {
+    "github": "f264a5f265374092e170ab4cd856fe2688bbc8bb",
+    "huggingface": "19ed0e26b2ed5569a98d45ad77790808398a75e4"
+  },
+  "qualification": {
+    "gate_version": "1.6.1",
+    "result": "PASSED"
+  },
+  "record_sha256": "26e4ed69b05072bc96f9cad21ff46739cd5931bb344dba41694cee28f7d88cb8",
+  "release_date": "2026-12-11",
+  "release_schema": "factory-1",
+  "release_tag": "v-ad2053fc8667430c",
+  "schema_version": 1,
+  "site_revision": 1,
+  "source": {
+    "name": "NOAA National Centers for Environmental Information (NCEI)",
+    "url": "https://www.ncei.noaa.gov/sites/default/files/2026-10/Storm%20Events%20Database%20Bulk%20Direct%20Download%20Documentation.pdf"
+  },
+  "splits": {
+    "eval": {
+      "rows": 3987
+    },
+    "holdout": {
+      "rows": 5691
+    },
+    "train": {
+      "rows": 16367
+    }
+  },
+  "summary": "At the moment a U.S. tornado is first reported, will the post-event damage survey assign it an EF2 or stronger rating?",
+  "task_type": "binary-classification",
+  "title": "Noaa Storm Events Tornado EF2",
+  "urls": {
+    "catalog": "https://earino.github.io/dataset-factory-site/",
+    "github": "https://github.com/earino/factory-noaa-storm-events-tornado-ef2",
+    "github_release": "https://github.com/earino/factory-noaa-storm-events-tornado-ef2/releases/tag/v-ad2053fc8667430c",
+    "huggingface": "https://huggingface.co/datasets/earino/factory-noaa-storm-events-tornado-ef2",
+    "huggingface_version": "https://huggingface.co/datasets/earino/factory-noaa-storm-events-tornado-ef2/tree/v-ad2053fc8667430c",
+    "version": "https://earino.github.io/factory-noaa-storm-events-tornado-ef2/versions/v-ad2053fc8667430c/",
+    "website": "https://earino.github.io/factory-noaa-storm-events-tornado-ef2/"
+  }
+}

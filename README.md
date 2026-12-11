@@ -15,6 +15,14 @@ configs:
     path: extract/private/holdout.csv
 ---
 
+<!-- dataset-factory:links -->
+**Dataset Factory · v-ad2053fc8667430c**
+
+[Dataset website](https://earino.github.io/factory-noaa-storm-events-tornado-ef2/versions/v-ad2053fc8667430c/) · [GitHub release](https://github.com/earino/factory-noaa-storm-events-tornado-ef2/releases/tag/v-ad2053fc8667430c) · [Hugging Face](https://huggingface.co/datasets/earino/factory-noaa-storm-events-tornado-ef2/tree/v-ad2053fc8667430c) · [Catalogue](https://earino.github.io/dataset-factory-site/)
+
+Artifact: f3829a9bc32f47f205540b15ff914aaf86b74582df9ade380fc4bde38e5276ca
+<!-- /dataset-factory:links -->
+
 # Will a reported U.S. tornado be rated EF2 or stronger? Forward intensity prediction from Storm Events at first report
 
 At the moment a U.S. tornado is first reported, will the post-event damage survey assign it an EF2 or stronger rating?
